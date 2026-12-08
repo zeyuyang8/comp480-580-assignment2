@@ -1,0 +1,8 @@
+{
+  "tid": "T-0b9738",
+  "error_code": "E-1100",
+  "body": "The app says the session token is invalid. This started happening after the update rolled out last week. The same steps worked fine until recently. Several people on the team are affected, not just one account. Our admin confirmed THE account is in good standing.",
+  "subject": "Authentication token rejected",
+  "platform": "ios",
+  "product": "SyncVault"
+}

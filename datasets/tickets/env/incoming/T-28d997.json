@@ -1,0 +1,8 @@
+{
+  "tid": "T-28d997",
+  "product": "SyncVault",
+  "subject": "Payment page times out",
+  "body": "Checkout spins and then times out. Our admin confirmed the account is in good standing. It seems worse when the connection is slow. The same steps worked fine until recently. This started happening after the update  rolled out last week.",
+  "error_code": "E-2310",
+  "platform": "windows"
+}

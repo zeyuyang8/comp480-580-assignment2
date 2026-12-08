@@ -1,0 +1,5 @@
+{
+  "tid": "T-0c49a8",
+  "title": "Error spike after deploy",
+  "report": "The request fails for some users. Our admin confirmed the account is in  good standing. It seems worse when the connection is slow.\nTraceback (most recent call last):\n  File \"src/sync/client.py\", line 356, in apply\nZeroDivisionError: operation failed\nBuild: 4.8.16"
+}

@@ -1,0 +1,300 @@
+2026-11-08T00:00:24Z INFO svc=media req=81c443ac msg=ok latency_ms=77
+2026-11-08T00:07:52Z INFO svc=media req=133b1b6b msg=ok latency_ms=45
+2026-11-08T00:11:29Z INFO svc=media req=77155560 msg=ok latency_ms=14
+2026-11-08T00:16:57Z INFO svc=media req=b30c1750 msg=ok latency_ms=45
+2026-11-08T00:18:46Z ERROR svc=media req=f80342ec code=DB_TIMEOUT msg=request failed
+2026-11-08T00:24:47Z INFO svc=media req=397d6707 msg=ok latency_ms=71
+2026-11-08T00:28:25Z INFO svc=media req=793d7f30 msg=ok latency_ms=39
+2026-11-08T00:34:21Z INFO svc=media req=82e6e4b4 msg=ok latency_ms=111
+2026-11-08T00:40:09Z INFO svc=media req=3930faf2 msg=ok latency_ms=47
+2026-11-08T00:42:30Z INFO svc=media req=438e930b msg=ok latency_ms=59
+2026-11-08T00:48:04Z INFO svc=media req=dadf78e5 msg=ok latency_ms=27
+2026-11-08T00:52:25Z ERROR svc=media req=312e1f93 code=TLS_HANDSHAKE msg=request failed
+2026-11-08T00:57:21Z ERROR svc=media req=2b442777 code=UPSTREAM_502 msg=request failed
+2026-11-08T01:02:24Z WARN svc=media req=64bea53a msg=slow response latency_ms=1994
+2026-11-08T01:06:48Z INFO svc=media req=c93341e1 msg=ok latency_ms=19
+2026-11-08T01:10:22Z INFO svc=media req=6f035a6b msg=ok latency_ms=102
+2026-11-08T01:17:42Z INFO svc=media req=10d755b9 msg=ok latency_ms=62
+2026-11-08T01:22:20Z INFO svc=media req=ea4da1b4 msg=ok latency_ms=52
+2026-11-08T01:25:40Z INFO svc=media req=33ac1399 msg=ok latency_ms=119
+2026-11-08T01:30:08Z INFO svc=media req=8849aae7 msg=ok latency_ms=8
+2026-11-08T01:33:54Z INFO svc=media req=a3e99dcb msg=ok latency_ms=47
+2026-11-08T01:40:51Z INFO svc=media req=53739ffa msg=ok latency_ms=112
+2026-11-08T01:44:03Z INFO svc=media req=f3fe77ef msg=ok latency_ms=72
+2026-11-08T01:49:28Z INFO svc=media req=694e2b11 msg=ok latency_ms=70
+2026-11-08T01:53:08Z INFO svc=media req=6038af0b msg=ok latency_ms=91
+2026-11-08T01:58:04Z INFO svc=media req=0d7278c1 msg=ok latency_ms=10
+2026-11-08T02:02:10Z INFO svc=media req=aa3698f7 msg=ok latency_ms=57
+2026-11-08T02:07:58Z INFO svc=media req=3f5c2db8 msg=ok latency_ms=47
+2026-11-08T02:13:03Z INFO svc=media req=6541faa0 msg=ok latency_ms=54
+2026-11-08T02:16:30Z INFO svc=media req=2a32d6cf msg=ok latency_ms=71
+2026-11-08T02:22:47Z INFO svc=media req=457d76d9 msg=ok latency_ms=17
+2026-11-08T02:25:52Z INFO svc=media req=7f8001d4 msg=ok latency_ms=92
+2026-11-08T02:30:56Z INFO svc=media req=e91585a6 msg=ok latency_ms=19
+2026-11-08T02:35:38Z INFO svc=media req=d8ab43e6 msg=ok latency_ms=103
+2026-11-08T02:41:31Z INFO svc=media req=336badac msg=ok latency_ms=39
+2026-11-08T02:44:47Z INFO svc=media req=0f08513c msg=ok latency_ms=46
+2026-11-08T02:50:31Z INFO svc=media req=7393c911 msg=ok latency_ms=96
+2026-11-08T02:52:43Z INFO svc=media req=49897e81 msg=ok latency_ms=45
+2026-11-08T02:57:23Z INFO svc=media req=0c1b4034 msg=ok latency_ms=6
+2026-11-08T03:03:47Z INFO svc=media req=fdc65a14 msg=ok latency_ms=11
+2026-11-08T03:07:40Z INFO svc=media req=7b50dca5 msg=ok latency_ms=17
+2026-11-08T03:11:47Z INFO svc=media req=3bc782f1 msg=ok latency_ms=116
+2026-11-08T03:17:59Z ERROR svc=media req=175a7609 code=OOM_KILLED msg=request failed
+2026-11-08T03:23:26Z INFO svc=media req=e6667f6a msg=ok latency_ms=32
+2026-11-08T03:26:35Z INFO svc=media req=73e6f896 msg=ok latency_ms=65
+2026-11-08T03:30:50Z INFO svc=media req=289492ba msg=ok latency_ms=7
+2026-11-08T03:37:03Z INFO svc=media req=43e93082 msg=ok latency_ms=78
+2026-11-08T03:42:21Z INFO svc=media req=f75a82d2 msg=ok latency_ms=97
+2026-11-08T03:45:31Z WARN svc=media req=7205c7a9 msg=slow response latency_ms=2945
+2026-11-08T03:48:51Z INFO svc=media req=c93e6bdd msg=ok latency_ms=101
+2026-11-08T03:56:39Z INFO svc=media req=ca58ddb6 msg=ok latency_ms=81
+2026-11-08T04:00:53Z INFO svc=media req=d9d9b534 msg=ok latency_ms=32
+2026-11-08T04:04:27Z INFO svc=media req=b58bce8e msg=ok latency_ms=51
+2026-11-08T04:08:09Z ERROR svc=media req=4bf29d60 code=DB_TIMEOUT msg=request failed
+2026-11-08T04:14:06Z INFO svc=media req=1d330c5b msg=ok latency_ms=5
+2026-11-08T04:17:21Z INFO svc=media req=086809a8 msg=ok latency_ms=30
+2026-11-08T04:22:56Z INFO svc=media req=4052dc54 msg=ok latency_ms=119
+2026-11-08T04:27:51Z INFO svc=media req=888eed88 msg=ok latency_ms=22
+2026-11-08T04:31:05Z INFO svc=media req=c34649e7 msg=ok latency_ms=77
+2026-11-08T04:36:15Z WARN svc=media req=2dac210f msg=slow response latency_ms=2581
+2026-11-08T04:42:44Z INFO svc=media req=8a17c681 msg=ok latency_ms=35
+2026-11-08T04:47:51Z INFO svc=media req=e6e2e039 msg=ok latency_ms=92
+2026-11-08T04:49:48Z INFO svc=media req=1c25de8e msg=ok latency_ms=23
+2026-11-08T04:55:19Z INFO svc=media req=165cccf2 msg=ok latency_ms=114
+2026-11-08T04:59:40Z WARN svc=media req=380e967d msg=slow response latency_ms=826
+2026-11-08T05:03:44Z WARN svc=media req=834ade78 msg=slow response latency_ms=1090
+2026-11-08T05:08:24Z INFO svc=media req=5327648e msg=ok latency_ms=101
+2026-11-08T05:15:26Z INFO svc=media req=729cd1db msg=ok latency_ms=90
+2026-11-08T05:20:19Z WARN svc=media req=de85cddf msg=slow response latency_ms=2481
+2026-11-08T05:24:20Z INFO svc=media req=39b44067 msg=ok latency_ms=81
+2026-11-08T05:29:28Z INFO svc=media req=9b701a2e msg=ok latency_ms=47
+2026-11-08T05:33:22Z INFO svc=media req=855fe3fc msg=ok latency_ms=42
+2026-11-08T05:38:24Z INFO svc=media req=a240663c msg=ok latency_ms=117
+2026-11-08T05:42:33Z INFO svc=media req=041c3894 msg=ok latency_ms=103
+2026-11-08T05:46:57Z INFO svc=media req=75f99e9c msg=ok latency_ms=74
+2026-11-08T05:51:24Z INFO svc=media req=bc059b16 msg=ok latency_ms=11
+2026-11-08T05:55:01Z INFO svc=media req=86de01a1 msg=ok latency_ms=62
+2026-11-08T06:00:32Z INFO svc=media req=38105c88 msg=ok latency_ms=97
+2026-11-08T06:04:04Z INFO svc=media req=ef4469e0 msg=ok latency_ms=69
+2026-11-08T06:10:39Z INFO svc=media req=51244570 msg=ok latency_ms=103
+2026-11-08T06:15:51Z INFO svc=media req=48f44571 msg=ok latency_ms=79
+2026-11-08T06:18:03Z INFO svc=media req=7247ca34 msg=ok latency_ms=9
+2026-11-08T06:25:39Z WARN svc=media req=f5dc0546 msg=slow response latency_ms=1669
+2026-11-08T06:28:05Z INFO svc=media req=a00285ce msg=ok latency_ms=53
+2026-11-08T06:32:19Z INFO svc=media req=04594290 msg=ok latency_ms=51
+2026-11-08T06:39:47Z INFO svc=media req=a26a3141 msg=ok latency_ms=70
+2026-11-08T06:44:34Z INFO svc=media req=9899f43b msg=ok latency_ms=34
+2026-11-08T06:46:06Z INFO svc=media req=501a4662 msg=ok latency_ms=44
+2026-11-08T06:53:07Z INFO svc=media req=33648122 msg=ok latency_ms=49
+2026-11-08T06:56:28Z INFO svc=media req=e5d7abb6 msg=ok latency_ms=12
+2026-11-08T07:01:47Z INFO svc=media req=9cada32b msg=ok latency_ms=40
+2026-11-08T07:07:16Z ERROR svc=media req=47bffa54 code=TLS_HANDSHAKE msg=request failed
+2026-11-08T07:10:13Z INFO svc=media req=1ea0b77a msg=ok latency_ms=116
+2026-11-08T07:15:46Z INFO svc=media req=9940f6e7 msg=ok latency_ms=45
+2026-11-08T07:20:12Z INFO svc=media req=4e8b5083 msg=ok latency_ms=106
+2026-11-08T07:24:41Z INFO svc=media req=43131c41 msg=ok latency_ms=89
+2026-11-08T07:30:07Z INFO svc=media req=9deb3caa msg=ok latency_ms=13
+2026-11-08T07:35:40Z INFO svc=media req=19c874a3 msg=ok latency_ms=50
+2026-11-08T07:39:19Z INFO svc=media req=2eba7973 msg=ok latency_ms=6
+2026-11-08T07:45:13Z INFO svc=media req=51590cf2 msg=ok latency_ms=52
+2026-11-08T07:46:49Z INFO svc=media req=e1c39247 msg=ok latency_ms=108
+2026-11-08T07:54:13Z INFO svc=media req=c544f8a6 msg=ok latency_ms=33
+2026-11-08T07:57:51Z INFO svc=media req=e45a4e13 msg=ok latency_ms=65
+2026-11-08T08:03:36Z INFO svc=media req=391f5585 msg=ok latency_ms=64
+2026-11-08T08:08:11Z INFO svc=media req=6e2bbbdd msg=ok latency_ms=75
+2026-11-08T08:10:49Z INFO svc=media req=18718ef1 msg=ok latency_ms=76
+2026-11-08T08:16:37Z INFO svc=media req=99644651 msg=ok latency_ms=37
+2026-11-08T08:21:57Z INFO svc=media req=b7cfa8a5 msg=ok latency_ms=23
+2026-11-08T08:26:33Z INFO svc=media req=8e8e266b msg=ok latency_ms=49
+2026-11-08T08:30:38Z INFO svc=media req=eaf25292 msg=ok latency_ms=75
+2026-11-08T08:35:07Z INFO svc=media req=cd240464 msg=ok latency_ms=64
+2026-11-08T08:41:05Z INFO svc=media req=3cdcd38f msg=ok latency_ms=118
+2026-11-08T08:44:56Z INFO svc=media req=f41aea7a msg=ok latency_ms=74
+2026-11-08T08:50:37Z INFO svc=media req=c3182d67 msg=ok latency_ms=97
+2026-11-08T08:55:00Z INFO svc=media req=e7082224 msg=ok latency_ms=11
+2026-11-08T08:56:43Z INFO svc=media req=12e330dd msg=ok latency_ms=72
+2026-11-08T09:04:18Z INFO svc=media req=4ad96c91 msg=ok latency_ms=118
+2026-11-08T09:08:37Z INFO svc=media req=f189c9df msg=ok latency_ms=68
+2026-11-08T09:11:35Z INFO svc=media req=3e6c313a msg=ok latency_ms=5
+2026-11-08T09:17:17Z INFO svc=media req=8337a293 msg=ok latency_ms=59
+2026-11-08T09:23:03Z INFO svc=media req=95bcfa74 msg=ok latency_ms=80
+2026-11-08T09:25:10Z INFO svc=media req=f52a4f46 msg=ok latency_ms=37
+2026-11-08T09:30:11Z INFO svc=media req=85aad7b5 msg=ok latency_ms=71
+2026-11-08T09:36:30Z WARN svc=media req=3e777014 msg=slow response latency_ms=2791
+2026-11-08T09:39:12Z WARN svc=media req=82e1841e msg=slow response latency_ms=1403
+2026-11-08T09:44:40Z INFO svc=media req=46233a23 msg=ok latency_ms=23
+2026-11-08T09:49:59Z ERROR svc=media req=6834f232 code=UPSTREAM_502 msg=request failed
+2026-11-08T09:53:05Z INFO svc=media req=65f25ebf msg=ok latency_ms=14
+2026-11-08T10:00:27Z INFO svc=media req=d267c047 msg=ok latency_ms=35
+2026-11-08T10:04:42Z WARN svc=media req=0d446c78 msg=slow response latency_ms=2663
+2026-11-08T10:07:59Z INFO svc=media req=896b84ed msg=ok latency_ms=57
+2026-11-08T10:14:39Z INFO svc=media req=101b5ad1 msg=ok latency_ms=78
+2026-11-08T10:18:06Z ERROR svc=media req=af6380e5 code=UPSTREAM_502 msg=request failed
+2026-11-08T10:21:24Z INFO svc=media req=c2606730 msg=ok latency_ms=105
+2026-11-08T10:27:21Z INFO svc=media req=ea9a3b18 msg=ok latency_ms=100
+2026-11-08T10:32:46Z INFO svc=media req=77ae31c7 msg=ok latency_ms=30
+2026-11-08T10:37:12Z INFO svc=media req=da1acb6c msg=ok latency_ms=47
+2026-11-08T10:41:15Z ERROR svc=media req=bf1ec53f code=UPSTREAM_502 msg=request failed
+2026-11-08T10:45:21Z INFO svc=media req=c2ebb42a msg=ok latency_ms=13
+2026-11-08T10:48:59Z INFO svc=media req=2e69985c msg=ok latency_ms=53
+2026-11-08T10:54:38Z INFO svc=media req=72990dfa msg=ok latency_ms=94
+2026-11-08T11:00:00Z INFO svc=media req=fd24152a msg=ok latency_ms=80
+2026-11-08T11:03:52Z INFO svc=media req=7a300b5b msg=ok latency_ms=51
+2026-11-08T11:10:32Z INFO svc=media req=fbdfa32b msg=ok latency_ms=10
+2026-11-08T11:14:03Z INFO svc=media req=87a37238 msg=ok latency_ms=62
+2026-11-08T11:19:42Z INFO svc=media req=f7b0e025 msg=ok latency_ms=67
+2026-11-08T11:23:06Z INFO svc=media req=7151e935 msg=ok latency_ms=86
+2026-11-08T11:26:34Z INFO svc=media req=1295a704 msg=ok latency_ms=93
+2026-11-08T11:32:47Z INFO svc=media req=44036d6c msg=ok latency_ms=8
+2026-11-08T11:38:14Z INFO svc=media req=f88d0497 msg=ok latency_ms=79
+2026-11-08T11:40:58Z INFO svc=media req=c69dece9 msg=ok latency_ms=41
+2026-11-08T11:47:20Z INFO svc=media req=31ca2b3a msg=ok latency_ms=27
+2026-11-08T11:51:24Z INFO svc=media req=86ae9a29 msg=ok latency_ms=7
+2026-11-08T11:54:02Z INFO svc=media req=37ff759e msg=ok latency_ms=45
+2026-11-08T12:01:37Z INFO svc=media req=5cad5273 msg=ok latency_ms=112
+2026-11-08T12:06:25Z ERROR svc=media req=128c423d code=OOM_KILLED msg=request failed
+2026-11-08T12:08:01Z INFO svc=media req=6da701d5 msg=ok latency_ms=44
+2026-11-08T12:13:36Z WARN svc=media req=69aa839e msg=slow response latency_ms=935
+2026-11-08T12:19:30Z INFO svc=media req=68715236 msg=ok latency_ms=74
+2026-11-08T12:22:54Z INFO svc=media req=ec975938 msg=ok latency_ms=24
+2026-11-08T12:29:47Z INFO svc=media req=2c4c24a2 msg=ok latency_ms=26
+2026-11-08T12:32:04Z INFO svc=media req=5549e114 msg=ok latency_ms=53
+2026-11-08T12:37:30Z INFO svc=media req=6b928f0c msg=ok latency_ms=62
+2026-11-08T12:42:01Z ERROR svc=media req=92bd9096 code=DB_TIMEOUT msg=request failed
+2026-11-08T12:47:27Z INFO svc=media req=cb6edeba msg=ok latency_ms=108
+2026-11-08T12:50:20Z WARN svc=media req=eae6c695 msg=slow response latency_ms=2516
+2026-11-08T12:54:52Z INFO svc=media req=baf06609 msg=ok latency_ms=54
+2026-11-08T12:59:48Z INFO svc=media req=c4c988ba msg=ok latency_ms=73
+2026-11-08T13:04:45Z INFO svc=media req=3e1d0ecc msg=ok latency_ms=24
+2026-11-08T13:10:25Z INFO svc=media req=16ec98d8 msg=ok latency_ms=15
+2026-11-08T13:13:34Z INFO svc=media req=261abfa0 msg=ok latency_ms=23
+2026-11-08T13:19:13Z INFO svc=media req=e51cead1 msg=ok latency_ms=40
+2026-11-08T13:23:00Z INFO svc=media req=fd767305 msg=ok latency_ms=77
+2026-11-08T13:27:35Z INFO svc=media req=2c0cd2f5 msg=ok latency_ms=58
+2026-11-08T13:32:13Z INFO svc=media req=cc8e484b msg=ok latency_ms=15
+2026-11-08T13:39:07Z INFO svc=media req=5a02a21f msg=ok latency_ms=80
+2026-11-08T13:42:11Z INFO svc=media req=68156754 msg=ok latency_ms=5
+2026-11-08T13:48:09Z INFO svc=media req=46106a25 msg=ok latency_ms=117
+2026-11-08T13:51:03Z INFO svc=media req=ee26ba4e msg=ok latency_ms=83
+2026-11-08T13:56:33Z INFO svc=media req=257234f3 msg=ok latency_ms=49
+2026-11-08T14:02:37Z INFO svc=media req=c7b36a2b msg=ok latency_ms=116
+2026-11-08T14:05:29Z INFO svc=media req=0ed88f0e msg=ok latency_ms=6
+2026-11-08T14:10:12Z INFO svc=media req=68419839 msg=ok latency_ms=10
+2026-11-08T14:15:14Z INFO svc=media req=e0ad4dee msg=ok latency_ms=14
+2026-11-08T14:21:55Z INFO svc=media req=5d458253 msg=ok latency_ms=61
+2026-11-08T14:24:24Z INFO svc=media req=3a3825e7 msg=ok latency_ms=43
+2026-11-08T14:28:33Z INFO svc=media req=aeb61eaa msg=ok latency_ms=32
+2026-11-08T14:35:19Z INFO svc=media req=dfc23120 msg=ok latency_ms=102
+2026-11-08T14:38:51Z INFO svc=media req=c22750ba msg=ok latency_ms=110
+2026-11-08T14:43:24Z INFO svc=media req=8ef9e960 msg=ok latency_ms=90
+2026-11-08T14:49:54Z ERROR svc=media req=0621a7e2 code=DB_TIMEOUT msg=request failed
+2026-11-08T14:52:00Z INFO svc=media req=c1568f2e msg=ok latency_ms=59
+2026-11-08T14:58:16Z INFO svc=media req=8cee0ca2 msg=ok latency_ms=31
+2026-11-08T15:02:14Z INFO svc=media req=e5716de4 msg=ok latency_ms=104
+2026-11-08T15:05:25Z INFO svc=media req=8748db28 msg=ok latency_ms=109
+2026-11-08T15:11:57Z INFO svc=media req=2e791593 msg=ok latency_ms=34
+2026-11-08T15:15:05Z INFO svc=media req=e2ed0d9a msg=ok latency_ms=52
+2026-11-08T15:19:34Z INFO svc=media req=2411c720 msg=ok latency_ms=39
+2026-11-08T15:26:37Z INFO svc=media req=117e329c msg=ok latency_ms=44
+2026-11-08T15:30:03Z INFO svc=media req=7ac88d04 msg=ok latency_ms=5
+2026-11-08T15:34:37Z INFO svc=media req=3cc225fb msg=ok latency_ms=55
+2026-11-08T15:39:13Z INFO svc=media req=1386b438 msg=ok latency_ms=36
+2026-11-08T15:44:47Z INFO svc=media req=a06619f3 msg=ok latency_ms=11
+2026-11-08T15:50:25Z INFO svc=media req=7b31e35c msg=ok latency_ms=9
+2026-11-08T15:53:04Z WARN svc=media req=5fcb61cb msg=slow response latency_ms=1594
+2026-11-08T15:57:21Z INFO svc=media req=89847462 msg=ok latency_ms=51
+2026-11-08T16:01:41Z INFO svc=media req=75b3bc6d msg=ok latency_ms=25
+2026-11-08T16:06:40Z INFO svc=media req=f5b1484e msg=ok latency_ms=73
+2026-11-08T16:10:58Z INFO svc=media req=f25b1ba7 msg=ok latency_ms=107
+2026-11-08T16:15:45Z INFO svc=media req=d1c6dac5 msg=ok latency_ms=24
+2026-11-08T16:22:21Z WARN svc=media req=1ccd8453 msg=slow response latency_ms=906
+2026-11-08T16:25:32Z INFO svc=media req=205b9faa msg=ok latency_ms=21
+2026-11-08T16:30:10Z INFO svc=media req=19177dd5 msg=ok latency_ms=110
+2026-11-08T16:36:17Z INFO svc=media req=9a19f216 msg=ok latency_ms=105
+2026-11-08T16:41:58Z INFO svc=media req=1fb8a97d msg=ok latency_ms=10
+2026-11-08T16:45:33Z INFO svc=media req=0235519d msg=ok latency_ms=80
+2026-11-08T16:48:44Z WARN svc=media req=91b9cfc8 msg=slow response latency_ms=1160
+2026-11-08T16:55:58Z INFO svc=media req=38ea2352 msg=ok latency_ms=117
+2026-11-08T16:58:46Z INFO svc=media req=37946373 msg=ok latency_ms=13
+2026-11-08T17:02:25Z INFO svc=media req=49e87f91 msg=ok latency_ms=93
+2026-11-08T17:07:38Z INFO svc=media req=c4f9a266 msg=ok latency_ms=7
+2026-11-08T17:13:50Z WARN svc=media req=a4e358a7 msg=slow response latency_ms=1748
+2026-11-08T17:17:42Z INFO svc=media req=b43b4e56 msg=ok latency_ms=67
+2026-11-08T17:23:39Z INFO svc=media req=339a1192 msg=ok latency_ms=97
+2026-11-08T17:26:41Z INFO svc=media req=a9364b36 msg=ok latency_ms=42
+2026-11-08T17:32:50Z INFO svc=media req=a9f297ae msg=ok latency_ms=22
+2026-11-08T17:35:29Z INFO svc=media req=7dccfe53 msg=ok latency_ms=22
+2026-11-08T17:41:23Z INFO svc=media req=839ec5f5 msg=ok latency_ms=105
+2026-11-08T17:45:50Z INFO svc=media req=f35f8b5a msg=ok latency_ms=60
+2026-11-08T17:49:31Z INFO svc=media req=ff68077f msg=ok latency_ms=85
+2026-11-08T17:54:56Z INFO svc=media req=3484b7d2 msg=ok latency_ms=10
+2026-11-08T18:00:06Z INFO svc=media req=02384f2e msg=ok latency_ms=82
+2026-11-08T18:04:04Z INFO svc=media req=7df5d07f msg=ok latency_ms=82
+2026-11-08T18:09:37Z INFO svc=media req=669798cc msg=ok latency_ms=93
+2026-11-08T18:13:04Z INFO svc=media req=34f01213 msg=ok latency_ms=10
+2026-11-08T18:17:54Z INFO svc=media req=84479e8e msg=ok latency_ms=38
+2026-11-08T18:24:17Z INFO svc=media req=c40ebba8 msg=ok latency_ms=36
+2026-11-08T18:26:08Z INFO svc=media req=aa6a15ec msg=ok latency_ms=12
+2026-11-08T18:33:58Z INFO svc=media req=634166a0 msg=ok latency_ms=77
+2026-11-08T18:38:32Z INFO svc=media req=96366e5c msg=ok latency_ms=83
+2026-11-08T18:41:57Z INFO svc=media req=707219e3 msg=ok latency_ms=24
+2026-11-08T18:46:20Z WARN svc=media req=f0663f08 msg=slow response latency_ms=1851
+2026-11-08T18:49:23Z WARN svc=media req=894dd809 msg=slow response latency_ms=958
+2026-11-08T18:54:47Z INFO svc=media req=1c8d4bc7 msg=ok latency_ms=84
+2026-11-08T19:00:46Z ERROR svc=media req=6361a3d3 code=DB_TIMEOUT msg=request failed
+2026-11-08T19:05:57Z INFO svc=media req=6afef9f5 msg=ok latency_ms=64
+2026-11-08T19:08:42Z INFO svc=media req=af819b7a msg=ok latency_ms=44
+2026-11-08T19:15:15Z INFO svc=media req=156b4ce8 msg=ok latency_ms=94
+2026-11-08T19:18:50Z INFO svc=media req=99ba73fb msg=ok latency_ms=31
+2026-11-08T19:24:38Z INFO svc=media req=dfa68366 msg=ok latency_ms=14
+2026-11-08T19:29:50Z ERROR svc=media req=70ce5417 code=QUOTA_EXCEEDED msg=request failed
+2026-11-08T19:33:44Z INFO svc=media req=2ddf6b7c msg=ok latency_ms=19
+2026-11-08T19:37:34Z INFO svc=media req=e593cbca msg=ok latency_ms=49
+2026-11-08T19:42:37Z INFO svc=media req=586eae32 msg=ok latency_ms=62
+2026-11-08T19:48:24Z INFO svc=media req=3f844f50 msg=ok latency_ms=97
+2026-11-08T19:50:52Z INFO svc=media req=1092faf0 msg=ok latency_ms=6
+2026-11-08T19:55:54Z INFO svc=media req=7a1634db msg=ok latency_ms=33
+2026-11-08T20:02:21Z INFO svc=media req=f7becf8e msg=ok latency_ms=14
+2026-11-08T20:06:30Z INFO svc=media req=3268bda1 msg=ok latency_ms=5
+2026-11-08T20:09:55Z INFO svc=media req=d9055b3f msg=ok latency_ms=17
+2026-11-08T20:14:22Z ERROR svc=media req=67557bed code=QUOTA_EXCEEDED msg=request failed
+2026-11-08T20:18:13Z WARN svc=media req=0b305c6c msg=slow response latency_ms=997
+2026-11-08T20:25:34Z INFO svc=media req=c4c14265 msg=ok latency_ms=19
+2026-11-08T20:28:04Z INFO svc=media req=6439528e msg=ok latency_ms=20
+2026-11-08T20:32:54Z INFO svc=media req=10930259 msg=ok latency_ms=93
+2026-11-08T20:36:52Z INFO svc=media req=c5013fc5 msg=ok latency_ms=23
+2026-11-08T20:42:48Z INFO svc=media req=a83377f1 msg=ok latency_ms=93
+2026-11-08T20:48:32Z WARN svc=media req=4c179cde msg=slow response latency_ms=2600
+2026-11-08T20:51:56Z INFO svc=media req=869b14c4 msg=ok latency_ms=61
+2026-11-08T20:55:57Z WARN svc=media req=767a4695 msg=slow response latency_ms=1833
+2026-11-08T21:01:41Z INFO svc=media req=80cd18ff msg=ok latency_ms=77
+2026-11-08T21:07:16Z INFO svc=media req=f8915327 msg=ok latency_ms=108
+2026-11-08T21:09:38Z WARN svc=media req=3ef2ad04 msg=slow response latency_ms=1743
+2026-11-08T21:15:11Z INFO svc=media req=eec6d4c9 msg=ok latency_ms=90
+2026-11-08T21:19:36Z INFO svc=media req=8b91be59 msg=ok latency_ms=49
+2026-11-08T21:26:31Z INFO svc=media req=2db0a41c msg=ok latency_ms=96
+2026-11-08T21:29:51Z INFO svc=media req=257cb27e msg=ok latency_ms=37
+2026-11-08T21:35:06Z INFO svc=media req=03d1b40f msg=ok latency_ms=5
+2026-11-08T21:39:11Z INFO svc=media req=e07baf0d msg=ok latency_ms=28
+2026-11-08T21:42:13Z INFO svc=media req=0741f69e msg=ok latency_ms=20
+2026-11-08T21:48:27Z INFO svc=media req=0ea51b39 msg=ok latency_ms=55
+2026-11-08T21:53:56Z INFO svc=media req=e802c29a msg=ok latency_ms=53
+2026-11-08T21:56:00Z INFO svc=media req=daa36a6d msg=ok latency_ms=42
+2026-11-08T22:02:40Z INFO svc=media req=cc8d25d7 msg=ok latency_ms=32
+2026-11-08T22:06:20Z INFO svc=media req=aa06da42 msg=ok latency_ms=84
+2026-11-08T22:11:03Z INFO svc=media req=67eaec5a msg=ok latency_ms=47
+2026-11-08T22:15:24Z INFO svc=media req=279120a3 msg=ok latency_ms=16
+2026-11-08T22:19:22Z INFO svc=media req=f21fd809 msg=ok latency_ms=47
+2026-11-08T22:25:21Z INFO svc=media req=b6956f78 msg=ok latency_ms=45
+2026-11-08T22:29:51Z INFO svc=media req=34ec80ef msg=ok latency_ms=101
+2026-11-08T22:33:57Z INFO svc=media req=81121157 msg=ok latency_ms=22
+2026-11-08T22:39:06Z INFO svc=media req=7eb4d636 msg=ok latency_ms=35
+2026-11-08T22:44:42Z INFO svc=media req=04212cbf msg=ok latency_ms=110
+2026-11-08T22:47:26Z INFO svc=media req=7428e0ca msg=ok latency_ms=15
+2026-11-08T22:55:14Z INFO svc=media req=4f799eec msg=ok latency_ms=90
+2026-11-08T22:58:52Z INFO svc=media req=10c34efc msg=ok latency_ms=101
+2026-11-08T23:01:27Z ERROR svc=media req=565aa1e7 code=QUOTA_EXCEEDED msg=request failed
+2026-11-08T23:09:08Z INFO svc=media req=833ecbac msg=ok latency_ms=50
+2026-11-08T23:11:18Z INFO svc=media req=ce644d81 msg=ok latency_ms=90
+2026-11-08T23:17:22Z INFO svc=media req=65a05557 msg=ok latency_ms=31

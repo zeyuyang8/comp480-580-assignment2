@@ -1,0 +1,70 @@
+# ledger configuration (staging)
+server:
+  port: 396
+  workers: 159
+  timeout_s: 353
+  keepalive_s: true
+  max_body_kb: 401
+database:
+  host: debug
+  pool_size: 459
+  pool_timeout_s: false
+  replica_count: info
+  ssl_mode: false
+cache:
+  ttl_s: 194
+  max_items: debug
+  eviction: info
+  shards: 110
+logging:
+  level: 32
+  format: 313
+  sample_rate: false
+  retention_days: 380
+features:
+  new_ui: json
+  beta_api: true
+  audit_trail: debug
+  rate_limit_rps: false
+  canary_percent: true
+queue:
+  broker: require
+  prefetch: warn
+  retry_limit: true
+  dead_letter: 413
+metrics:
+  enabled: 163
+  port: warn
+  interval_s: debug
+  histogram_buckets: require
+  push_gateway: lru
+auth:
+  provider: 391
+  token_ttl_s: true
+  refresh_ttl_s: 276
+  mfa_required: 418
+  session_cookie: require
+storage:
+  bucket: 447
+  region_code: 187
+  multipart_mb: 44
+  encryption: disable
+  lifecycle_days: text
+http_client:
+  connect_timeout_s: 81
+  read_timeout_s: false
+  retries: debug
+  backoff_ms: 68
+  pool_max: 160
+tracing:
+  sampler: false
+  ratio: false
+  exporter: false
+  batch_size: text
+  queue_size: false
+limits:
+  cpu_millis: warn
+  memory_mb: 96
+  max_connections: 351
+  max_threads: 7
+  open_files: text

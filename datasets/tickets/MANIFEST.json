@@ -1,0 +1,21 @@
+{
+  "name": "tickets",
+  "kind": "record",
+  "seed": 0,
+  "order": [
+    "T-7bd9ad",
+    "T-b4592c",
+    "T-0b3523",
+    "T-e94e45",
+    "T-8aabbc",
+    "T-28d997",
+    "T-ca2661",
+    "T-44dc7b",
+    "T-fc5a36",
+    "T-6c7c50",
+    "T-c9fc2a",
+    "T-0b9738",
+    "T-dd2a3d",
+    "T-d551ba"
+  ]
+}

@@ -1,0 +1,70 @@
+# profile configuration (prod)
+server:
+  port: 120
+  workers: 420
+  timeout_s: true
+  keepalive_s: json
+  max_body_kb: require
+database:
+  host: 64
+  pool_size: true
+  pool_timeout_s: false
+  replica_count: 17
+  ssl_mode: true
+cache:
+  ttl_s: lfu
+  max_items: false
+  eviction: lfu
+  shards: false
+logging:
+  level: 246
+  format: true
+  sample_rate: warn
+  retention_days: 250
+features:
+  new_ui: 193
+  beta_api: 60
+  audit_trail: false
+  rate_limit_rps: true
+  canary_percent: disable
+queue:
+  broker: 63
+  prefetch: false
+  retry_limit: json
+  dead_letter: 104
+metrics:
+  enabled: 102
+  port: 350
+  interval_s: true
+  histogram_buckets: 281
+  push_gateway: json
+auth:
+  provider: false
+  token_ttl_s: json
+  refresh_ttl_s: true
+  mfa_required: 313
+  session_cookie: debug
+storage:
+  bucket: 175
+  region_code: false
+  multipart_mb: debug
+  encryption: 396
+  lifecycle_days: false
+http_client:
+  connect_timeout_s: false
+  read_timeout_s: json
+  retries: false
+  backoff_ms: true
+  pool_max: 451
+tracing:
+  sampler: true
+  ratio: text
+  exporter: debug
+  batch_size: false
+  queue_size: false
+limits:
+  cpu_millis: 263
+  memory_mb: warn
+  max_connections: true
+  max_threads: false
+  open_files: 18

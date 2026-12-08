@@ -1,0 +1,6 @@
+[project]
+name = "hw2-minhash-agent"
+version = "0.1.0"
+description = "COMP 480/580 Assignment 2: MinHash task-level and content-level reuse"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "matplotlib>=3.8"]

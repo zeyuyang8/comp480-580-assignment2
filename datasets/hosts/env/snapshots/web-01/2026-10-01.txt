@@ -1,0 +1,166 @@
+host: web-01
+snapshot: 2026-10-01
+os: ubuntu 22.04
+
+[packages]
+nginx 8.6.7
+openssl 8.11.18
+postgresql 1.17.12
+redis 2.18.9
+python3 2.0.22
+nodejs 5.8.11
+curl 6.1.9
+git 1.6.19
+vim 4.5.11
+htop 4.10.10
+rsync 4.17.15
+sudo 3.13.0
+bash 4.2.0
+systemd 3.16.26
+docker 1.19.26
+containerd 8.9.10
+kubelet 4.7.7
+chrony 2.8.11
+auditd 3.9.20
+jq 1.4.13
+zlib 5.9.3
+libssl 2.4.20
+libxml2 7.2.18
+sqlite3 1.19.17
+gcc 7.6.29
+make 1.1.29
+perl 5.1.2
+tar 1.1.1
+gzip 6.15.25
+unzip 7.7.0
+wget 8.12.9
+tmux 1.7.21
+logrotate 3.7.29
+cron 2.14.17
+openssh 5.15.28
+iptables 4.18.15
+nftables 3.1.23
+fail2ban 1.15.12
+prometheus-node 4.6.27
+grafana-agent 3.13.8
+libcrypto1 1.1.3
+libcrypto2 8.0.19
+libcrypto3 4.13.18
+libcrypto4 7.3.2
+libcrypto5 1.18.28
+libcrypto6 5.18.22
+libcrypto7 7.14.13
+libevent1 5.3.4
+libevent2 5.9.21
+libevent3 6.13.15
+libevent4 5.10.26
+libevent5 1.4.3
+libevent6 6.15.16
+libevent7 7.10.6
+libyaml1 5.17.13
+libyaml2 2.15.0
+libyaml3 3.5.13
+libyaml4 4.10.4
+libyaml5 3.2.19
+libyaml6 6.13.29
+libyaml7 7.13.22
+libcurl1 4.15.25
+libcurl2 3.19.3
+libcurl3 3.7.18
+libcurl4 8.12.2
+libcurl5 6.0.22
+libcurl6 2.19.14
+libcurl7 4.7.0
+libpng1 6.19.8
+libpng2 6.18.16
+libpng3 3.4.23
+libpng4 7.15.27
+libpng5 2.17.8
+libpng6 4.11.2
+libpng7 4.13.20
+libffi1 3.10.7
+libffi2 5.3.29
+libffi3 6.10.29
+libffi4 7.3.13
+libffi5 5.19.3
+libffi6 4.4.4
+libffi7 8.15.12
+libuuid1 2.7.17
+libuuid2 2.15.15
+libuuid3 2.15.28
+libuuid4 1.2.12
+libuuid5 6.7.23
+libuuid6 3.0.23
+libuuid7 8.7.26
+libzstd1 3.16.27
+libzstd2 1.11.24
+libzstd3 6.10.7
+libzstd4 3.2.25
+libzstd5 7.6.26
+libzstd6 8.18.22
+libzstd7 4.19.9
+
+[ports]
+tcp/443 open
+tcp/3000 open
+tcp/5432 open
+tcp/9100 open
+
+[users]
+root
+deploy
+monitor
+
+[services]
+sshd.service enabled
+nginx.service enabled
+cron.service enabled
+chronyd.service enabled
+auditd.service enabled
+docker.service enabled
+kubelet.service disabled
+rsyslog.service disabled
+snapd.service enabled
+ufw.service enabled
+postfix.service disabled
+node-exporter.service enabled
+fluent-bit.service disabled
+unattended-upgrades.service disabled
+multipathd.service disabled
+
+[sysctl]
+net.ipv4.tcp_keepalive_time = 564
+net.ipv4.somaxconn = 548
+net.ipv4.swappiness = 667
+net.ipv4.pid_max = 304
+net.ipv4.file-max = 353
+net.ipv4.rmem_max = 420
+net.ipv4.wmem_max = 425
+net.core.tcp_keepalive_time = 602
+net.core.somaxconn = 586
+net.core.swappiness = 705
+net.core.pid_max = 342
+net.core.file-max = 391
+net.core.rmem_max = 458
+net.core.wmem_max = 463
+vm.tcp_keepalive_time = 931
+vm.somaxconn = 915
+vm.swappiness = 134
+vm.pid_max = 671
+vm.file-max = 720
+vm.rmem_max = 787
+vm.wmem_max = 792
+kernel.tcp_keepalive_time = 445
+kernel.somaxconn = 429
+kernel.swappiness = 548
+kernel.pid_max = 185
+kernel.file-max = 234
+kernel.rmem_max = 301
+kernel.wmem_max = 306
+fs.tcp_keepalive_time = 921
+fs.somaxconn = 905
+fs.swappiness = 124
+fs.pid_max = 661
+fs.file-max = 710
+fs.rmem_max = 777
+fs.wmem_max = 782

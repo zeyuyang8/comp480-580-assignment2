@@ -1,0 +1,5 @@
+{
+  "tid": "T-2be795",
+  "title": "Unhandled exception reported",
+  "report": "The request fails for  some users. Several people on the team are affected, not just one account. We can share screenshots if that helps the investigation.\nTraceback (most recent call last):\n  File \"src/sync/models.py\", line 393, in resolve\nKeyError: bad input\nBuild: 4.5.5"
+}

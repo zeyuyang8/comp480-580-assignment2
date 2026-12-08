@@ -1,0 +1,5 @@
+{
+  "tid": "T-b35eb9",
+  "title": "Error spike after deploy",
+  "report": "The nightly batch aborted halfway. We already tried restarting the device and clearing the cache. This started happening after the update rolled out last week.\nTraceback (most recent call last):\n  File \"src/auth/client.py\", line 261, in refresh\nAttributeError: unexpected state\nBuild: 4.1.7"
+}

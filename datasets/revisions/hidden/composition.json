@@ -1,0 +1,16 @@
+{
+  "T-89774a": "dup",
+  "T-e0fa86": "dup",
+  "T-b2e6c3": "dup",
+  "T-38df24": "dup",
+  "T-c38900": "hard_negative",
+  "T-166635": "hard_negative",
+  "T-965d96": "hard_negative",
+  "T-c7e20e": "hard_negative",
+  "T-d21794": "novel",
+  "T-ed4a79": "novel",
+  "T-58c53d": "novel",
+  "T-06c8d8": "novel",
+  "T-800091": "repeat",
+  "T-4816ba": "repeat"
+}

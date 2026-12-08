@@ -1,0 +1,7 @@
+{
+  "tid": "T-0543e4",
+  "service": "notifier",
+  "env_a": "dev",
+  "env_b": "staging",
+  "question": "List the dotted keys (section.key) whose values differ between the two environments."
+}

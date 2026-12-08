@@ -1,0 +1,8 @@
+{
+  "tid": "T-c9fc2a",
+  "product": "MailHive",
+  "error_code": "E-2310",
+  "platform": "android",
+  "subject": "Payment page times out",
+  "body": "The billing screen never finishes loading. We already tried restarting the device and clearing the cache. The problem is intermittent but happens most mornings. This started happening after the update rolled out last week. We can share screenshots if that helps the investigation."
+}

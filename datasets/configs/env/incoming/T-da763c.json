@@ -1,0 +1,7 @@
+{
+  "tid": "T-da763c",
+  "service": "indexer",
+  "env_a": "prod",
+  "env_b": "dev",
+  "question": "List the dotted keys (section.key) whose values differ between the two environments."
+}

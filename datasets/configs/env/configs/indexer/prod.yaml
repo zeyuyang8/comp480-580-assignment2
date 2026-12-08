@@ -1,0 +1,70 @@
+# indexer configuration (prod)
+server:
+  port: true
+  workers: debug
+  timeout_s: 393
+  keepalive_s: false
+  max_body_kb: false
+database:
+  host: false
+  pool_size: true
+  pool_timeout_s: true
+  replica_count: 367
+  ssl_mode: text
+cache:
+  ttl_s: true
+  max_items: lfu
+  eviction: 462
+  shards: warn
+logging:
+  level: false
+  format: 430
+  sample_rate: false
+  retention_days: info
+features:
+  new_ui: false
+  beta_api: require
+  audit_trail: 403
+  rate_limit_rps: 18
+  canary_percent: info
+queue:
+  broker: 390
+  prefetch: debug
+  retry_limit: 257
+  dead_letter: true
+metrics:
+  enabled: false
+  port: json
+  interval_s: true
+  histogram_buckets: false
+  push_gateway: info
+auth:
+  provider: 237
+  token_ttl_s: lfu
+  refresh_ttl_s: true
+  mfa_required: 212
+  session_cookie: 373
+storage:
+  bucket: 410
+  region_code: text
+  multipart_mb: false
+  encryption: true
+  lifecycle_days: true
+http_client:
+  connect_timeout_s: true
+  read_timeout_s: false
+  retries: require
+  backoff_ms: 124
+  pool_max: 5
+tracing:
+  sampler: 63
+  ratio: 223
+  exporter: require
+  batch_size: true
+  queue_size: 296
+limits:
+  cpu_millis: info
+  memory_mb: true
+  max_connections: false
+  max_threads: info
+  open_files: 297

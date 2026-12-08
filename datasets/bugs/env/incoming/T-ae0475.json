@@ -1,0 +1,5 @@
+{
+  "tid": "T-ae0475",
+  "title": "Error spike after deploy",
+  "report": "The nightly batch aborted halfway. The same steps worked fine until recently. Please advise as this is blocking our month-end work.\nTraceback (most recent call last):\n  File \"src/auth/client.py\", line 111, in commit\nTimeoutError: unexpected state\nBuild: 4.4.4 "
+}

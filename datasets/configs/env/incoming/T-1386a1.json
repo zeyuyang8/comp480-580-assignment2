@@ -1,0 +1,7 @@
+{
+  "tid": "T-1386a1",
+  "service": "scheduler",
+  "env_a": "prod",
+  "env_b": "staging",
+  "question": "List the dotted keys (section.key) whose values differ between the two environments."
+}

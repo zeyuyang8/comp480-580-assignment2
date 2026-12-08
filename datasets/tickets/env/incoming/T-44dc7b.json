@@ -1,0 +1,8 @@
+{
+  "tid": "T-44dc7b",
+  "product": "SyncVault",
+  "error_code": "E-1100",
+  "platform": "android",
+  "subject": "Authentication token rejected",
+  "body": "The app says the session token is invalid. We already tried restarting the device and clearing the cache. This started happening after the update rolled out last week. We can share screenshots if that helps the investigation. Several people on the team are affected, not just one account."
+}

@@ -1,0 +1,121 @@
+{
+  "T-1386a1": {
+    "keys": [
+      "cache.ttl_s",
+      "database.host",
+      "database.replica_count",
+      "metrics.enabled",
+      "storage.region_code",
+      "tracing.ratio"
+    ]
+  },
+  "T-190282": {
+    "keys": [
+      "database.host",
+      "limits.open_files",
+      "metrics.push_gateway",
+      "storage.region_code"
+    ]
+  },
+  "T-7edd06": {
+    "keys": [
+      "auth.provider",
+      "database.host",
+      "features.beta_api",
+      "features.new_ui",
+      "queue.dead_letter"
+    ]
+  },
+  "T-187e6b": {
+    "keys": [
+      "features.audit_trail",
+      "server.max_body_kb",
+      "server.workers"
+    ]
+  },
+  "T-45694b": {
+    "keys": [
+      "database.host",
+      "features.audit_trail",
+      "server.max_body_kb"
+    ]
+  },
+  "T-0543e4": {
+    "keys": [
+      "database.host",
+      "features.rate_limit_rps",
+      "limits.cpu_millis",
+      "storage.lifecycle_days"
+    ]
+  },
+  "T-fd99a2": {
+    "keys": [
+      "cache.ttl_s",
+      "database.host",
+      "database.replica_count",
+      "metrics.enabled",
+      "storage.region_code",
+      "tracing.ratio"
+    ]
+  },
+  "T-68eb1d": {
+    "keys": [
+      "database.host",
+      "features.audit_trail",
+      "server.max_body_kb"
+    ]
+  },
+  "T-950d8b": {
+    "keys": [
+      "database.host",
+      "features.audit_trail",
+      "server.max_body_kb"
+    ]
+  },
+  "T-2f0fe1": {
+    "keys": [
+      "auth.provider",
+      "auth.refresh_ttl_s",
+      "cache.eviction",
+      "features.beta_api",
+      "features.new_ui",
+      "metrics.interval_s",
+      "queue.dead_letter",
+      "queue.retry_limit"
+    ]
+  },
+  "T-117638": {
+    "keys": [
+      "database.host",
+      "metrics.push_gateway",
+      "server.max_body_kb"
+    ]
+  },
+  "T-1441a6": {
+    "keys": [
+      "limits.max_connections",
+      "metrics.push_gateway",
+      "server.max_body_kb",
+      "server.port",
+      "storage.lifecycle_days",
+      "storage.multipart_mb"
+    ]
+  },
+  "T-da763c": {
+    "keys": [
+      "database.host",
+      "features.audit_trail",
+      "server.max_body_kb"
+    ]
+  },
+  "T-bf059e": {
+    "keys": [
+      "database.pool_timeout_s",
+      "limits.open_files",
+      "metrics.push_gateway",
+      "storage.region_code",
+      "tracing.queue_size",
+      "tracing.sampler"
+    ]
+  }
+}

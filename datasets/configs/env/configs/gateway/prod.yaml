@@ -1,0 +1,70 @@
+# gateway configuration (prod)
+server:
+  port: 485
+  workers: 101
+  timeout_s: 313
+  keepalive_s: json
+  max_body_kb: disable
+database:
+  host: warn
+  pool_size: false
+  pool_timeout_s: 374
+  replica_count: 356
+  ssl_mode: 273
+cache:
+  ttl_s: 496
+  max_items: 249
+  eviction: 386
+  shards: true
+logging:
+  level: 294
+  format: false
+  sample_rate: debug
+  retention_days: lru
+features:
+  new_ui: false
+  beta_api: false
+  audit_trail: 211
+  rate_limit_rps: 400
+  canary_percent: false
+queue:
+  broker: info
+  prefetch: false
+  retry_limit: info
+  dead_letter: 195
+metrics:
+  enabled: true
+  port: lfu
+  interval_s: warn
+  histogram_buckets: 328
+  push_gateway: debug
+auth:
+  provider: 393
+  token_ttl_s: require
+  refresh_ttl_s: false
+  mfa_required: debug
+  session_cookie: 25
+storage:
+  bucket: 22
+  region_code: debug
+  multipart_mb: 385
+  encryption: true
+  lifecycle_days: 29
+http_client:
+  connect_timeout_s: false
+  read_timeout_s: 57
+  retries: 20
+  backoff_ms: true
+  pool_max: false
+tracing:
+  sampler: require
+  ratio: true
+  exporter: 352
+  batch_size: 342
+  queue_size: 92
+limits:
+  cpu_millis: false
+  memory_mb: info
+  max_connections: require
+  max_threads: 342
+  open_files: 370

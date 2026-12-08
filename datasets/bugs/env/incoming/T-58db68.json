@@ -1,0 +1,5 @@
+{
+  "tid": "T-58db68",
+  "title": "Crash in production",
+  "report": "The page shows a generic error banner. This started happening after the update rolled out last week. We can share screenshots if that helps the investigation.\nTraceback (most recent call last):\n  File \"src/search/client.py\", line 344, in load\nZeroDivisionError: operation failed\nBuild: 4.8.0"
+}

@@ -1,0 +1,300 @@
+2026-11-08T00:00:21Z INFO svc=payments req=e1bafd3f msg=ok latency_ms=68
+2026-11-08T00:05:53Z INFO svc=payments req=9d142afe msg=ok latency_ms=104
+2026-11-08T00:10:37Z INFO svc=payments req=691e5e1d msg=ok latency_ms=88
+2026-11-08T00:17:10Z INFO svc=payments req=1a234510 msg=ok latency_ms=70
+2026-11-08T00:19:34Z INFO svc=payments req=356da152 msg=ok latency_ms=81
+2026-11-08T00:24:54Z INFO svc=payments req=b18b54b4 msg=ok latency_ms=65
+2026-11-08T00:28:22Z INFO svc=payments req=36c1c53b msg=ok latency_ms=40
+2026-11-08T00:35:34Z INFO svc=payments req=d3cc45f4 msg=ok latency_ms=105
+2026-11-08T00:37:46Z WARN svc=payments req=601da841 msg=slow response latency_ms=2567
+2026-11-08T00:42:22Z INFO svc=payments req=12bebbd0 msg=ok latency_ms=36
+2026-11-08T00:47:53Z INFO svc=payments req=e901b131 msg=ok latency_ms=98
+2026-11-08T00:54:28Z INFO svc=payments req=34cd2b97 msg=ok latency_ms=105
+2026-11-08T00:57:55Z INFO svc=payments req=b2f8f66f msg=ok latency_ms=64
+2026-11-08T01:01:12Z INFO svc=payments req=65064552 msg=ok latency_ms=54
+2026-11-08T01:06:58Z INFO svc=payments req=d4cf0f07 msg=ok latency_ms=59
+2026-11-08T01:11:31Z INFO svc=payments req=7890d53f msg=ok latency_ms=62
+2026-11-08T01:17:01Z INFO svc=payments req=fed3f257 msg=ok latency_ms=75
+2026-11-08T01:21:11Z WARN svc=payments req=8b72b4b2 msg=slow response latency_ms=1254
+2026-11-08T01:26:28Z INFO svc=payments req=31f31371 msg=ok latency_ms=33
+2026-11-08T01:31:59Z INFO svc=payments req=f2a6f3b6 msg=ok latency_ms=62
+2026-11-08T01:33:57Z INFO svc=payments req=a34e6a3f msg=ok latency_ms=22
+2026-11-08T01:38:12Z INFO svc=payments req=c625cb3d msg=ok latency_ms=22
+2026-11-08T01:42:55Z INFO svc=payments req=db7ac93d msg=ok latency_ms=51
+2026-11-08T01:48:09Z INFO svc=payments req=d3561800 msg=ok latency_ms=40
+2026-11-08T01:54:48Z INFO svc=payments req=66e072c7 msg=ok latency_ms=38
+2026-11-08T01:58:19Z INFO svc=payments req=28112af5 msg=ok latency_ms=106
+2026-11-08T02:02:09Z INFO svc=payments req=fd281ce8 msg=ok latency_ms=53
+2026-11-08T02:06:25Z INFO svc=payments req=e2758df1 msg=ok latency_ms=88
+2026-11-08T02:10:46Z INFO svc=payments req=5ddfd04e msg=ok latency_ms=7
+2026-11-08T02:15:53Z INFO svc=payments req=bbafc1bd msg=ok latency_ms=49
+2026-11-08T02:22:00Z INFO svc=payments req=1746c2a2 msg=ok latency_ms=96
+2026-11-08T02:27:49Z INFO svc=payments req=c5e7d3f2 msg=ok latency_ms=106
+2026-11-08T02:30:06Z INFO svc=payments req=0660f0ed msg=ok latency_ms=69
+2026-11-08T02:34:47Z INFO svc=payments req=811bc830 msg=ok latency_ms=54
+2026-11-08T02:40:25Z ERROR svc=payments req=a86f96d1 code=TLS_HANDSHAKE msg=request failed
+2026-11-08T02:43:55Z INFO svc=payments req=5b896b16 msg=ok latency_ms=37
+2026-11-08T02:48:21Z INFO svc=payments req=a1aacb6b msg=ok latency_ms=116
+2026-11-08T02:53:12Z INFO svc=payments req=27397077 msg=ok latency_ms=39
+2026-11-08T02:57:38Z INFO svc=payments req=ab37d62b msg=ok latency_ms=14
+2026-11-08T03:02:15Z WARN svc=payments req=35acc146 msg=slow response latency_ms=2558
+2026-11-08T03:06:49Z INFO svc=payments req=b71e2f0e msg=ok latency_ms=58
+2026-11-08T03:12:23Z INFO svc=payments req=331012f2 msg=ok latency_ms=46
+2026-11-08T03:17:10Z INFO svc=payments req=f9e0253d msg=ok latency_ms=108
+2026-11-08T03:23:13Z ERROR svc=payments req=0082f090 code=UPSTREAM_502 msg=request failed
+2026-11-08T03:25:27Z INFO svc=payments req=d6fd30e6 msg=ok latency_ms=70
+2026-11-08T03:31:26Z INFO svc=payments req=49f75633 msg=ok latency_ms=119
+2026-11-08T03:37:34Z INFO svc=payments req=7382b992 msg=ok latency_ms=91
+2026-11-08T03:39:44Z INFO svc=payments req=95e93b2d msg=ok latency_ms=45
+2026-11-08T03:46:10Z INFO svc=payments req=57787ed8 msg=ok latency_ms=64
+2026-11-08T03:50:54Z INFO svc=payments req=cbad6b74 msg=ok latency_ms=100
+2026-11-08T03:54:12Z INFO svc=payments req=01ffaaa5 msg=ok latency_ms=48
+2026-11-08T04:00:27Z WARN svc=payments req=1aefd8db msg=slow response latency_ms=1381
+2026-11-08T04:03:10Z INFO svc=payments req=067905c2 msg=ok latency_ms=100
+2026-11-08T04:08:39Z INFO svc=payments req=ac539432 msg=ok latency_ms=20
+2026-11-08T04:14:04Z INFO svc=payments req=a9511c23 msg=ok latency_ms=35
+2026-11-08T04:17:39Z INFO svc=payments req=97c8f769 msg=ok latency_ms=21
+2026-11-08T04:23:15Z INFO svc=payments req=3492215d msg=ok latency_ms=36
+2026-11-08T04:28:57Z INFO svc=payments req=8976fb23 msg=ok latency_ms=50
+2026-11-08T04:33:31Z ERROR svc=payments req=1f258e01 code=UPSTREAM_502 msg=request failed
+2026-11-08T04:38:32Z INFO svc=payments req=81dc65a5 msg=ok latency_ms=114
+2026-11-08T04:41:09Z INFO svc=payments req=869698f3 msg=ok latency_ms=52
+2026-11-08T04:47:52Z INFO svc=payments req=949cb69c msg=ok latency_ms=78
+2026-11-08T04:50:55Z INFO svc=payments req=14006466 msg=ok latency_ms=30
+2026-11-08T04:56:18Z INFO svc=payments req=9748ec16 msg=ok latency_ms=8
+2026-11-08T05:01:07Z INFO svc=payments req=e038f7a6 msg=ok latency_ms=54
+2026-11-08T05:06:12Z INFO svc=payments req=2c737c68 msg=ok latency_ms=22
+2026-11-08T05:08:32Z INFO svc=payments req=a707db39 msg=ok latency_ms=30
+2026-11-08T05:15:26Z INFO svc=payments req=3b1e3175 msg=ok latency_ms=38
+2026-11-08T05:20:28Z INFO svc=payments req=e5347f5e msg=ok latency_ms=28
+2026-11-08T05:24:31Z INFO svc=payments req=149cb730 msg=ok latency_ms=108
+2026-11-08T05:26:56Z INFO svc=payments req=aaf6b15f msg=ok latency_ms=93
+2026-11-08T05:33:19Z INFO svc=payments req=54034917 msg=ok latency_ms=36
+2026-11-08T05:36:04Z INFO svc=payments req=ad168288 msg=ok latency_ms=109
+2026-11-08T05:43:33Z INFO svc=payments req=1f7a2faa msg=ok latency_ms=90
+2026-11-08T05:48:26Z INFO svc=payments req=356cd166 msg=ok latency_ms=13
+2026-11-08T05:50:47Z WARN svc=payments req=6e0bdd0e msg=slow response latency_ms=1440
+2026-11-08T05:57:16Z INFO svc=payments req=69b58d0d msg=ok latency_ms=117
+2026-11-08T06:00:51Z INFO svc=payments req=136c2e0b msg=ok latency_ms=58
+2026-11-08T06:05:09Z INFO svc=payments req=52bf8566 msg=ok latency_ms=75
+2026-11-08T06:11:50Z INFO svc=payments req=16ef5027 msg=ok latency_ms=78
+2026-11-08T06:15:01Z INFO svc=payments req=2d7c623d msg=ok latency_ms=97
+2026-11-08T06:20:45Z INFO svc=payments req=d83d2ee6 msg=ok latency_ms=112
+2026-11-08T06:24:35Z INFO svc=payments req=e3455b0f msg=ok latency_ms=23
+2026-11-08T06:29:14Z INFO svc=payments req=010080a5 msg=ok latency_ms=87
+2026-11-08T06:34:32Z INFO svc=payments req=0da0b8ba msg=ok latency_ms=110
+2026-11-08T06:37:37Z INFO svc=payments req=84a8871c msg=ok latency_ms=14
+2026-11-08T06:42:59Z INFO svc=payments req=c6d27cee msg=ok latency_ms=111
+2026-11-08T06:47:45Z INFO svc=payments req=72f22530 msg=ok latency_ms=85
+2026-11-08T06:51:02Z INFO svc=payments req=d0f7a9e6 msg=ok latency_ms=8
+2026-11-08T06:57:13Z INFO svc=payments req=9c5ba56a msg=ok latency_ms=99
+2026-11-08T07:00:08Z INFO svc=payments req=1c576e77 msg=ok latency_ms=69
+2026-11-08T07:05:45Z INFO svc=payments req=fe8de818 msg=ok latency_ms=97
+2026-11-08T07:12:12Z INFO svc=payments req=a05fe562 msg=ok latency_ms=60
+2026-11-08T07:15:38Z INFO svc=payments req=5f3f50fb msg=ok latency_ms=81
+2026-11-08T07:20:49Z ERROR svc=payments req=fba1c469 code=UPSTREAM_502 msg=request failed
+2026-11-08T07:26:14Z INFO svc=payments req=aa53fcf0 msg=ok latency_ms=77
+2026-11-08T07:28:20Z INFO svc=payments req=447e3869 msg=ok latency_ms=20
+2026-11-08T07:35:39Z INFO svc=payments req=fdb6a0e2 msg=ok latency_ms=77
+2026-11-08T07:39:57Z INFO svc=payments req=544199a4 msg=ok latency_ms=98
+2026-11-08T07:44:18Z INFO svc=payments req=8ab9f025 msg=ok latency_ms=114
+2026-11-08T07:46:51Z INFO svc=payments req=b13e21a6 msg=ok latency_ms=72
+2026-11-08T07:53:11Z INFO svc=payments req=93e30086 msg=ok latency_ms=85
+2026-11-08T07:56:48Z WARN svc=payments req=e23c159a msg=slow response latency_ms=1630
+2026-11-08T08:01:59Z INFO svc=payments req=e97d4830 msg=ok latency_ms=23
+2026-11-08T08:08:33Z INFO svc=payments req=bd8ca36a msg=ok latency_ms=116
+2026-11-08T08:12:59Z INFO svc=payments req=e6135824 msg=ok latency_ms=60
+2026-11-08T08:17:02Z INFO svc=payments req=833c7813 msg=ok latency_ms=5
+2026-11-08T08:20:24Z INFO svc=payments req=16832f6e msg=ok latency_ms=79
+2026-11-08T08:24:36Z INFO svc=payments req=03d6d5b0 msg=ok latency_ms=70
+2026-11-08T08:31:25Z ERROR svc=payments req=10d064ee code=OOM_KILLED msg=request failed
+2026-11-08T08:36:11Z INFO svc=payments req=281eb390 msg=ok latency_ms=25
+2026-11-08T08:39:02Z INFO svc=payments req=bc36fd83 msg=ok latency_ms=41
+2026-11-08T08:45:38Z INFO svc=payments req=2c82155f msg=ok latency_ms=32
+2026-11-08T08:48:33Z WARN svc=payments req=cb2f06fe msg=slow response latency_ms=873
+2026-11-08T08:52:37Z INFO svc=payments req=7e096b81 msg=ok latency_ms=54
+2026-11-08T08:58:35Z WARN svc=payments req=92c6361e msg=slow response latency_ms=1520
+2026-11-08T09:02:57Z ERROR svc=payments req=be663afb code=QUOTA_EXCEEDED msg=request failed
+2026-11-08T09:08:08Z INFO svc=payments req=5ccc84e8 msg=ok latency_ms=61
+2026-11-08T09:10:45Z INFO svc=payments req=c1b38ceb msg=ok latency_ms=27
+2026-11-08T09:16:13Z INFO svc=payments req=056aeb99 msg=ok latency_ms=112
+2026-11-08T09:20:37Z INFO svc=payments req=8a239bb3 msg=ok latency_ms=45
+2026-11-08T09:26:46Z WARN svc=payments req=7ecd2912 msg=slow response latency_ms=2475
+2026-11-08T09:30:40Z INFO svc=payments req=525beca9 msg=ok latency_ms=51
+2026-11-08T09:34:42Z INFO svc=payments req=1ef96b84 msg=ok latency_ms=16
+2026-11-08T09:40:09Z INFO svc=payments req=85e5f74a msg=ok latency_ms=105
+2026-11-08T09:44:16Z INFO svc=payments req=2e3f3a8a msg=ok latency_ms=109
+2026-11-08T09:48:50Z INFO svc=payments req=e1f5fb68 msg=ok latency_ms=111
+2026-11-08T09:55:10Z INFO svc=payments req=f9e23ea8 msg=ok latency_ms=110
+2026-11-08T10:00:25Z WARN svc=payments req=58664592 msg=slow response latency_ms=1622
+2026-11-08T10:04:14Z INFO svc=payments req=3f7ada16 msg=ok latency_ms=81
+2026-11-08T10:07:22Z INFO svc=payments req=f071feda msg=ok latency_ms=93
+2026-11-08T10:11:29Z INFO svc=payments req=222582cf msg=ok latency_ms=95
+2026-11-08T10:19:14Z INFO svc=payments req=be4e2862 msg=ok latency_ms=75
+2026-11-08T10:23:25Z INFO svc=payments req=32c4a553 msg=ok latency_ms=69
+2026-11-08T10:25:29Z INFO svc=payments req=454d0f81 msg=ok latency_ms=76
+2026-11-08T10:30:42Z INFO svc=payments req=68dd8340 msg=ok latency_ms=88
+2026-11-08T10:37:35Z INFO svc=payments req=b5d42c7f msg=ok latency_ms=70
+2026-11-08T10:41:11Z INFO svc=payments req=95696db2 msg=ok latency_ms=76
+2026-11-08T10:46:19Z INFO svc=payments req=40b461ca msg=ok latency_ms=87
+2026-11-08T10:50:08Z INFO svc=payments req=f8d65912 msg=ok latency_ms=26
+2026-11-08T10:55:14Z INFO svc=payments req=0aedf643 msg=ok latency_ms=22
+2026-11-08T10:58:27Z INFO svc=payments req=cdb34db9 msg=ok latency_ms=57
+2026-11-08T11:05:59Z INFO svc=payments req=600681ad msg=ok latency_ms=65
+2026-11-08T11:10:18Z INFO svc=payments req=f48d3cde msg=ok latency_ms=78
+2026-11-08T11:13:29Z INFO svc=payments req=1ab82c21 msg=ok latency_ms=8
+2026-11-08T11:19:19Z INFO svc=payments req=1e4cca4b msg=ok latency_ms=13
+2026-11-08T11:23:23Z INFO svc=payments req=d55e9bea msg=ok latency_ms=6
+2026-11-08T11:26:35Z ERROR svc=payments req=bc347437 code=OOM_KILLED msg=request failed
+2026-11-08T11:32:20Z INFO svc=payments req=e9bbfe23 msg=ok latency_ms=99
+2026-11-08T11:35:36Z INFO svc=payments req=cfa77419 msg=ok latency_ms=90
+2026-11-08T11:41:52Z INFO svc=payments req=78aa211d msg=ok latency_ms=79
+2026-11-08T11:47:24Z INFO svc=payments req=1f6521f2 msg=ok latency_ms=61
+2026-11-08T11:52:24Z INFO svc=payments req=faf8d408 msg=ok latency_ms=40
+2026-11-08T11:56:59Z INFO svc=payments req=f6f3a7ec msg=ok latency_ms=11
+2026-11-08T11:58:55Z WARN svc=payments req=18b80b8e msg=slow response latency_ms=2121
+2026-11-08T12:04:20Z INFO svc=payments req=47e8b08d msg=ok latency_ms=17
+2026-11-08T12:08:45Z INFO svc=payments req=785b0bf6 msg=ok latency_ms=42
+2026-11-08T12:13:46Z INFO svc=payments req=66dece9e msg=ok latency_ms=21
+2026-11-08T12:20:39Z INFO svc=payments req=972b2c78 msg=ok latency_ms=24
+2026-11-08T12:22:59Z INFO svc=payments req=bb4f207a msg=ok latency_ms=64
+2026-11-08T12:27:49Z INFO svc=payments req=9e368985 msg=ok latency_ms=14
+2026-11-08T12:34:07Z INFO svc=payments req=65eed269 msg=ok latency_ms=35
+2026-11-08T12:36:03Z INFO svc=payments req=ad7db3b9 msg=ok latency_ms=14
+2026-11-08T12:43:02Z INFO svc=payments req=fc18867b msg=ok latency_ms=75
+2026-11-08T12:46:51Z WARN svc=payments req=16fabf4f msg=slow response latency_ms=1669
+2026-11-08T12:51:02Z INFO svc=payments req=0b898919 msg=ok latency_ms=39
+2026-11-08T12:57:29Z INFO svc=payments req=115898c5 msg=ok latency_ms=18
+2026-11-08T12:59:29Z WARN svc=payments req=f014a40d msg=slow response latency_ms=1204
+2026-11-08T13:06:20Z INFO svc=payments req=04776b5a msg=ok latency_ms=64
+2026-11-08T13:10:53Z INFO svc=payments req=d2532218 msg=ok latency_ms=26
+2026-11-08T13:15:41Z INFO svc=payments req=0720ea5d msg=ok latency_ms=25
+2026-11-08T13:20:46Z INFO svc=payments req=b887f69a msg=ok latency_ms=45
+2026-11-08T13:23:04Z INFO svc=payments req=24657bb5 msg=ok latency_ms=94
+2026-11-08T13:29:50Z INFO svc=payments req=da71303e msg=ok latency_ms=67
+2026-11-08T13:35:09Z INFO svc=payments req=e2dd424d msg=ok latency_ms=48
+2026-11-08T13:37:49Z ERROR svc=payments req=4b5bc28b code=DB_TIMEOUT msg=request failed
+2026-11-08T13:43:26Z ERROR svc=payments req=3b38ac5c code=UPSTREAM_502 msg=request failed
+2026-11-08T13:48:48Z ERROR svc=payments req=614901fd code=TLS_HANDSHAKE msg=request failed
+2026-11-08T13:53:26Z INFO svc=payments req=ef245a1b msg=ok latency_ms=100
+2026-11-08T13:55:37Z INFO svc=payments req=fdafd803 msg=ok latency_ms=119
+2026-11-08T14:00:59Z INFO svc=payments req=298ba671 msg=ok latency_ms=23
+2026-11-08T14:07:03Z INFO svc=payments req=f116ced1 msg=ok latency_ms=98
+2026-11-08T14:12:19Z INFO svc=payments req=29c20416 msg=ok latency_ms=34
+2026-11-08T14:15:05Z INFO svc=payments req=b6f9bd03 msg=ok latency_ms=109
+2026-11-08T14:20:14Z INFO svc=payments req=6912cb56 msg=ok latency_ms=35
+2026-11-08T14:24:46Z INFO svc=payments req=2b3d9c70 msg=ok latency_ms=57
+2026-11-08T14:30:31Z INFO svc=payments req=bb42751f msg=ok latency_ms=52
+2026-11-08T14:35:00Z INFO svc=payments req=046d1dbd msg=ok latency_ms=23
+2026-11-08T14:37:59Z WARN svc=payments req=57a4cdf4 msg=slow response latency_ms=1279
+2026-11-08T14:44:47Z INFO svc=payments req=64cea6b0 msg=ok latency_ms=73
+2026-11-08T14:46:49Z INFO svc=payments req=d697e8cb msg=ok latency_ms=81
+2026-11-08T14:51:52Z INFO svc=payments req=710274e8 msg=ok latency_ms=79
+2026-11-08T14:56:37Z INFO svc=payments req=97ac98b6 msg=ok latency_ms=98
+2026-11-08T15:01:35Z INFO svc=payments req=7bf4317f msg=ok latency_ms=16
+2026-11-08T15:05:48Z INFO svc=payments req=0a9a9734 msg=ok latency_ms=11
+2026-11-08T15:11:24Z INFO svc=payments req=ccdedad7 msg=ok latency_ms=33
+2026-11-08T15:15:37Z INFO svc=payments req=9d108769 msg=ok latency_ms=50
+2026-11-08T15:21:12Z INFO svc=payments req=34624663 msg=ok latency_ms=20
+2026-11-08T15:26:23Z ERROR svc=payments req=d9fce775 code=OOM_KILLED msg=request failed
+2026-11-08T15:28:50Z INFO svc=payments req=ef3c98cb msg=ok latency_ms=71
+2026-11-08T15:33:50Z WARN svc=payments req=282098b8 msg=slow response latency_ms=1632
+2026-11-08T15:40:18Z INFO svc=payments req=434df74b msg=ok latency_ms=59
+2026-11-08T15:43:34Z WARN svc=payments req=cae44962 msg=slow response latency_ms=2269
+2026-11-08T15:49:47Z WARN svc=payments req=ae2c4468 msg=slow response latency_ms=1089
+2026-11-08T15:54:41Z WARN svc=payments req=92175945 msg=slow response latency_ms=1012
+2026-11-08T15:57:11Z INFO svc=payments req=18054db0 msg=ok latency_ms=48
+2026-11-08T16:01:31Z INFO svc=payments req=a1add60a msg=ok latency_ms=95
+2026-11-08T16:08:43Z INFO svc=payments req=8ddaeb0b msg=ok latency_ms=27
+2026-11-08T16:13:57Z INFO svc=payments req=359b213b msg=ok latency_ms=109
+2026-11-08T16:15:39Z INFO svc=payments req=32b07883 msg=ok latency_ms=24
+2026-11-08T16:23:13Z INFO svc=payments req=eb209785 msg=ok latency_ms=65
+2026-11-08T16:24:46Z INFO svc=payments req=ed4f12ec msg=ok latency_ms=67
+2026-11-08T16:30:47Z INFO svc=payments req=f2bf53a3 msg=ok latency_ms=86
+2026-11-08T16:36:40Z INFO svc=payments req=78754d59 msg=ok latency_ms=60
+2026-11-08T16:41:59Z INFO svc=payments req=c4462826 msg=ok latency_ms=9
+2026-11-08T16:44:14Z INFO svc=payments req=c68f024c msg=ok latency_ms=32
+2026-11-08T16:51:05Z INFO svc=payments req=b380f486 msg=ok latency_ms=30
+2026-11-08T16:55:38Z INFO svc=payments req=44aad9ce msg=ok latency_ms=10
+2026-11-08T16:59:13Z INFO svc=payments req=ea0a77ff msg=ok latency_ms=80
+2026-11-08T17:03:21Z INFO svc=payments req=e480c0ea msg=ok latency_ms=60
+2026-11-08T17:07:08Z INFO svc=payments req=25591b66 msg=ok latency_ms=45
+2026-11-08T17:14:24Z INFO svc=payments req=c8e874cf msg=ok latency_ms=79
+2026-11-08T17:18:10Z INFO svc=payments req=e6fdbc32 msg=ok latency_ms=73
+2026-11-08T17:21:57Z INFO svc=payments req=26350d3b msg=ok latency_ms=109
+2026-11-08T17:28:04Z INFO svc=payments req=75a00690 msg=ok latency_ms=8
+2026-11-08T17:31:44Z INFO svc=payments req=fda0cbc4 msg=ok latency_ms=99
+2026-11-08T17:37:28Z WARN svc=payments req=0a4f0dd1 msg=slow response latency_ms=1341
+2026-11-08T17:40:05Z INFO svc=payments req=441d7414 msg=ok latency_ms=83
+2026-11-08T17:46:28Z INFO svc=payments req=d55dd0cc msg=ok latency_ms=47
+2026-11-08T17:49:35Z INFO svc=payments req=6edb8a1f msg=ok latency_ms=7
+2026-11-08T17:54:31Z INFO svc=payments req=7dbe0eb7 msg=ok latency_ms=68
+2026-11-08T17:58:56Z INFO svc=payments req=466eebdc msg=ok latency_ms=24
+2026-11-08T18:04:06Z INFO svc=payments req=c669badf msg=ok latency_ms=73
+2026-11-08T18:09:36Z INFO svc=payments req=047df812 msg=ok latency_ms=43
+2026-11-08T18:14:04Z INFO svc=payments req=733909fb msg=ok latency_ms=42
+2026-11-08T18:17:28Z INFO svc=payments req=f5487931 msg=ok latency_ms=94
+2026-11-08T18:21:39Z INFO svc=payments req=bc803137 msg=ok latency_ms=99
+2026-11-08T18:29:16Z INFO svc=payments req=ca3719f7 msg=ok latency_ms=74
+2026-11-08T18:32:37Z INFO svc=payments req=0a98a9d7 msg=ok latency_ms=93
+2026-11-08T18:36:40Z INFO svc=payments req=b55bb9f6 msg=ok latency_ms=77
+2026-11-08T18:43:19Z INFO svc=payments req=b7ba691c msg=ok latency_ms=38
+2026-11-08T18:47:11Z INFO svc=payments req=7f41f0a9 msg=ok latency_ms=111
+2026-11-08T18:50:45Z INFO svc=payments req=d7bdc8a7 msg=ok latency_ms=71
+2026-11-08T18:54:23Z INFO svc=payments req=c876191b msg=ok latency_ms=11
+2026-11-08T18:59:55Z INFO svc=payments req=5467f5eb msg=ok latency_ms=89
+2026-11-08T19:05:13Z WARN svc=payments req=f119bdff msg=slow response latency_ms=1329
+2026-11-08T19:09:51Z INFO svc=payments req=9a9beab6 msg=ok latency_ms=72
+2026-11-08T19:14:26Z INFO svc=payments req=59e74b48 msg=ok latency_ms=76
+2026-11-08T19:18:27Z INFO svc=payments req=74905726 msg=ok latency_ms=39
+2026-11-08T19:22:59Z INFO svc=payments req=50677395 msg=ok latency_ms=66
+2026-11-08T19:29:02Z INFO svc=payments req=496f002c msg=ok latency_ms=5
+2026-11-08T19:34:03Z INFO svc=payments req=0db395a8 msg=ok latency_ms=91
+2026-11-08T19:38:50Z INFO svc=payments req=c15aa4ab msg=ok latency_ms=48
+2026-11-08T19:42:31Z WARN svc=payments req=a1edccc0 msg=slow response latency_ms=2627
+2026-11-08T19:48:34Z INFO svc=payments req=08849fb3 msg=ok latency_ms=57
+2026-11-08T19:53:12Z ERROR svc=payments req=43f97535 code=DB_TIMEOUT msg=request failed
+2026-11-08T19:56:45Z INFO svc=payments req=2f2ff9ea msg=ok latency_ms=42
+2026-11-08T20:00:01Z INFO svc=payments req=718c9c81 msg=ok latency_ms=36
+2026-11-08T20:05:12Z INFO svc=payments req=5727c0eb msg=ok latency_ms=28
+2026-11-08T20:10:33Z INFO svc=payments req=7841f638 msg=ok latency_ms=74
+2026-11-08T20:15:29Z INFO svc=payments req=83a4edb2 msg=ok latency_ms=65
+2026-11-08T20:19:05Z INFO svc=payments req=1ac7e51a msg=ok latency_ms=29
+2026-11-08T20:23:19Z INFO svc=payments req=c47f3744 msg=ok latency_ms=54
+2026-11-08T20:28:42Z ERROR svc=payments req=85f71906 code=UPSTREAM_502 msg=request failed
+2026-11-08T20:33:20Z INFO svc=payments req=12b0877f msg=ok latency_ms=42
+2026-11-08T20:39:38Z INFO svc=payments req=fe9b3a53 msg=ok latency_ms=110
+2026-11-08T20:43:15Z INFO svc=payments req=4ce29e05 msg=ok latency_ms=94
+2026-11-08T20:46:29Z INFO svc=payments req=ac21f2df msg=ok latency_ms=44
+2026-11-08T20:52:04Z INFO svc=payments req=5e392bf1 msg=ok latency_ms=68
+2026-11-08T20:57:13Z INFO svc=payments req=b35191e9 msg=ok latency_ms=73
+2026-11-08T21:01:38Z INFO svc=payments req=5a481462 msg=ok latency_ms=91
+2026-11-08T21:06:03Z INFO svc=payments req=134c89c8 msg=ok latency_ms=92
+2026-11-08T21:10:49Z INFO svc=payments req=8aa2fb63 msg=ok latency_ms=81
+2026-11-08T21:15:09Z INFO svc=payments req=aaf44dfb msg=ok latency_ms=114
+2026-11-08T21:21:34Z INFO svc=payments req=f05106b8 msg=ok latency_ms=98
+2026-11-08T21:25:12Z INFO svc=payments req=a12e1481 msg=ok latency_ms=83
+2026-11-08T21:30:47Z INFO svc=payments req=9e4eff60 msg=ok latency_ms=28
+2026-11-08T21:34:46Z INFO svc=payments req=7dca4b7f msg=ok latency_ms=67
+2026-11-08T21:37:27Z INFO svc=payments req=0d9d27b5 msg=ok latency_ms=116
+2026-11-08T21:44:44Z INFO svc=payments req=092d4d16 msg=ok latency_ms=117
+2026-11-08T21:47:56Z INFO svc=payments req=c5cb87f1 msg=ok latency_ms=71
+2026-11-08T21:53:26Z INFO svc=payments req=be701e34 msg=ok latency_ms=45
+2026-11-08T21:57:17Z INFO svc=payments req=543dbd19 msg=ok latency_ms=68
+2026-11-08T22:01:13Z INFO svc=payments req=c696f923 msg=ok latency_ms=29
+2026-11-08T22:06:29Z INFO svc=payments req=fd670bff msg=ok latency_ms=30
+2026-11-08T22:12:59Z INFO svc=payments req=20ed24b4 msg=ok latency_ms=21
+2026-11-08T22:14:58Z INFO svc=payments req=fdc424e1 msg=ok latency_ms=27
+2026-11-08T22:20:56Z INFO svc=payments req=21df124b msg=ok latency_ms=29
+2026-11-08T22:24:28Z INFO svc=payments req=505f6ac4 msg=ok latency_ms=104
+2026-11-08T22:29:28Z INFO svc=payments req=4f17fcb4 msg=ok latency_ms=100
+2026-11-08T22:34:45Z INFO svc=payments req=0e40d32e msg=ok latency_ms=90
+2026-11-08T22:40:16Z INFO svc=payments req=ec8aa16a msg=ok latency_ms=81
+2026-11-08T22:43:38Z WARN svc=payments req=6392e1f2 msg=slow response latency_ms=912
+2026-11-08T22:47:46Z INFO svc=payments req=626a077b msg=ok latency_ms=47
+2026-11-08T22:52:48Z INFO svc=payments req=67b80689 msg=ok latency_ms=10
+2026-11-08T22:59:21Z INFO svc=payments req=f09fbbb8 msg=ok latency_ms=26
+2026-11-08T23:01:43Z INFO svc=payments req=f4a22bca msg=ok latency_ms=22
+2026-11-08T23:06:40Z INFO svc=payments req=7bd2c253 msg=ok latency_ms=104
+2026-11-08T23:13:41Z INFO svc=payments req=dcb97f3e msg=ok latency_ms=99
+2026-11-08T23:17:44Z INFO svc=payments req=1914430d msg=ok latency_ms=14

@@ -1,0 +1,8 @@
+{
+  "tid": "T-6c7c50",
+  "error_code": "E-1204",
+  "platform": "ios",
+  "subject": "Sync stalls at 99 percent",
+  "product": "SyncVault",
+  "body": "Hello, FILES stop syncing near the end. It seems worse when the connection is slow. We already tried restarting the device and clearing the cache. This started happening after the update rolled out last week. Please advise as this is blocking our month-end work. Thanks."
+}

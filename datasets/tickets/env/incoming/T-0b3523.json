@@ -1,0 +1,8 @@
+{
+  "tid": "T-0b3523",
+  "product": "LedgerLite",
+  "error_code": "E-4100",
+  "platform": "windows",
+  "subject": "Export produces empty file",
+  "body": "The exported report is zero bytes. The same steps worked fine until recently. We already tried restarting the device and clearing the cache. It seems worse when the connection is slow. Several people on the team are affected, not just one account."
+}

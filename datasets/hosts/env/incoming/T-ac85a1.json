@@ -1,0 +1,7 @@
+{
+  "tid": "T-ac85a1",
+  "question": "Which packages have a different version in the later snapshot than in the earlier snapshot of this host?",
+  "to_snapshot": "2026-11-01",
+  "from_snapshot": "2026-10-15",
+  "host": "web-01"
+}

@@ -1,0 +1,58 @@
+{
+  "T-4c8d32": {
+    "category": "hr",
+    "sensitivity": "restricted"
+  },
+  "T-07251b": {
+    "category": "legal",
+    "sensitivity": "internal"
+  },
+  "T-7b1fdf": {
+    "category": "it-security",
+    "sensitivity": "internal"
+  },
+  "T-50e7fc": {
+    "category": "it-security",
+    "sensitivity": "internal"
+  },
+  "T-17d1bb": {
+    "category": "legal",
+    "sensitivity": "internal"
+  },
+  "T-b56801": {
+    "category": "finance",
+    "sensitivity": "restricted"
+  },
+  "T-10a221": {
+    "category": "legal",
+    "sensitivity": "internal"
+  },
+  "T-d0a6d8": {
+    "category": "it-security",
+    "sensitivity": "restricted"
+  },
+  "T-f42eba": {
+    "category": "legal",
+    "sensitivity": "internal"
+  },
+  "T-87cde1": {
+    "category": "it-security",
+    "sensitivity": "internal"
+  },
+  "T-bf7733": {
+    "category": "legal",
+    "sensitivity": "internal"
+  },
+  "T-64177c": {
+    "category": "finance",
+    "sensitivity": "restricted"
+  },
+  "T-6c7a79": {
+    "category": "it-security",
+    "sensitivity": "restricted"
+  },
+  "T-f97369": {
+    "category": "it-security",
+    "sensitivity": "internal"
+  }
+}

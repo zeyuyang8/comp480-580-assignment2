@@ -1,0 +1,5 @@
+{
+  "tid": "T-7fb8d3",
+  "title": "Crash in production",
+  "report": "The request fails for some users. Please advise as this is blocking our month-end work. Our admin confirmed the account is in good standing.\nTraceback (most recent call last):\n  File \"src/auth/client.py\", line 93, in refresh\nPermissionError: bad input\nBuild: 4.5.1"
+}

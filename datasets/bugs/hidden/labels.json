@@ -1,0 +1,58 @@
+{
+  "T-7c6617": {
+    "component": "storage",
+    "root_cause": "missing-key"
+  },
+  "T-7fb8d3": {
+    "component": "identity",
+    "root_cause": "permissions"
+  },
+  "T-ae0475": {
+    "component": "identity",
+    "root_cause": "timeout"
+  },
+  "T-9d0837": {
+    "component": "storage",
+    "root_cause": "arithmetic"
+  },
+  "T-2be795": {
+    "component": "storage",
+    "root_cause": "missing-key"
+  },
+  "T-2b325f": {
+    "component": "discovery",
+    "root_cause": "arithmetic"
+  },
+  "T-cffed8": {
+    "component": "discovery",
+    "root_cause": "arithmetic"
+  },
+  "T-b35eb9": {
+    "component": "identity",
+    "root_cause": "null-reference"
+  },
+  "T-d482e0": {
+    "component": "storage",
+    "root_cause": "missing-key"
+  },
+  "T-8d36c1": {
+    "component": "frontend",
+    "root_cause": "permissions"
+  },
+  "T-58db68": {
+    "component": "discovery",
+    "root_cause": "arithmetic"
+  },
+  "T-0c49a8": {
+    "component": "storage",
+    "root_cause": "arithmetic"
+  },
+  "T-3e6519": {
+    "component": "storage",
+    "root_cause": "arithmetic"
+  },
+  "T-42f971": {
+    "component": "payments",
+    "root_cause": "missing-key"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "tid": "T-42f971",
+  "title": "Crash in production",
+  "report": "The request fails for some users. Several people on the team are affected, not just one account. This started  happening after the update rolled out last week.\nTraceback (most recent call last):\n  File \"src/billing/session.py\", line 337, in apply\nKeyError: unexpected state\nBuild: 4.2.17"
+}

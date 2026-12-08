@@ -1,0 +1,21 @@
+{
+  "name": "hosts",
+  "kind": "corpus",
+  "seed": 0,
+  "order": [
+    "T-6411a4",
+    "T-ff3b95",
+    "T-fe71c8",
+    "T-46e7de",
+    "T-ac85a1",
+    "T-272ee8",
+    "T-2de0c0",
+    "T-f97c4f",
+    "T-c35ff9",
+    "T-52babe",
+    "T-902ebe",
+    "T-f37b26",
+    "T-7a25a6",
+    "T-30579d"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "tid": "T-8aabbc",
+  "subject": "Export produces empty file",
+  "platform": "ios",
+  "body": "Download completes but the file is empty. Nothing changed on our side as far as we can tell. We already tried restarting the device and clearing the cache. The problem is INTERMITTENT but happens most mornings. It seems worse when the connection is slow.",
+  "error_code": "E-4100",
+  "product": "MailHive"
+}

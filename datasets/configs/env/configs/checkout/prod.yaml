@@ -1,0 +1,70 @@
+# checkout configuration (prod)
+server:
+  port: info
+  workers: disable
+  timeout_s: 400
+  keepalive_s: disable
+  max_body_kb: 63
+database:
+  host: true
+  pool_size: 25
+  pool_timeout_s: debug
+  replica_count: 179
+  ssl_mode: 28
+cache:
+  ttl_s: 164
+  max_items: warn
+  eviction: true
+  shards: disable
+logging:
+  level: info
+  format: 275
+  sample_rate: 88
+  retention_days: false
+features:
+  new_ui: true
+  beta_api: 53
+  audit_trail: 162
+  rate_limit_rps: true
+  canary_percent: 88
+queue:
+  broker: json
+  prefetch: lfu
+  retry_limit: text
+  dead_letter: disable
+metrics:
+  enabled: 346
+  port: false
+  interval_s: 486
+  histogram_buckets: true
+  push_gateway: json
+auth:
+  provider: require
+  token_ttl_s: debug
+  refresh_ttl_s: 356
+  mfa_required: 247
+  session_cookie: false
+storage:
+  bucket: 211
+  region_code: 254
+  multipart_mb: 64
+  encryption: 247
+  lifecycle_days: false
+http_client:
+  connect_timeout_s: 339
+  read_timeout_s: true
+  retries: true
+  backoff_ms: warn
+  pool_max: false
+tracing:
+  sampler: json
+  ratio: true
+  exporter: 429
+  batch_size: text
+  queue_size: 266
+limits:
+  cpu_millis: disable
+  memory_mb: 217
+  max_connections: 461
+  max_threads: true
+  open_files: debug

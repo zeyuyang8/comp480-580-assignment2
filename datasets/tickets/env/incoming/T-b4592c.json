@@ -1,0 +1,8 @@
+{
+  "tid": "T-b4592c",
+  "product": "SyncVault",
+  "error_code": "E-1100",
+  "platform": "ios",
+  "subject": "Authentication token rejected",
+  "body": "The app says the session token is invalid. Please advise as this is blocking our month-end work. The same steps worked fine until recently. It seems worse when the connection is slow. The problem is intermittent but happens most mornings."
+}

@@ -1,0 +1,5 @@
+{
+  "tid": "T-3e6519",
+  "title": "Unhandled exception reported",
+  "report": "A background job crashes repeatedly. We already tried restarting  the device and clearing the cache. The same steps worked fine until recently.\nTraceback (most recent call last):\n  File \"src/sync/utils.py\", line 302, in apply\nZeroDivisionError: unexpected state\nBuild: 4.2.6"
+}

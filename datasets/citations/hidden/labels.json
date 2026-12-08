@@ -1,0 +1,58 @@
+{
+  "T-8c7158": {
+    "status": "mismatch",
+    "field": "year"
+  },
+  "T-0c1838": {
+    "status": "mismatch",
+    "field": "pages"
+  },
+  "T-95b375": {
+    "status": "verified",
+    "field": "none"
+  },
+  "T-3b2f72": {
+    "status": "verified",
+    "field": "none"
+  },
+  "T-91589f": {
+    "status": "verified",
+    "field": "none"
+  },
+  "T-a0ec10": {
+    "status": "verified",
+    "field": "none"
+  },
+  "T-a4ec5e": {
+    "status": "verified",
+    "field": "none"
+  },
+  "T-2b99a4": {
+    "status": "verified",
+    "field": "none"
+  },
+  "T-80aad4": {
+    "status": "mismatch",
+    "field": "pages"
+  },
+  "T-1d9bdd": {
+    "status": "mismatch",
+    "field": "year"
+  },
+  "T-9234a6": {
+    "status": "mismatch",
+    "field": "year"
+  },
+  "T-004154": {
+    "status": "verified",
+    "field": "none"
+  },
+  "T-fccc5c": {
+    "status": "verified",
+    "field": "none"
+  },
+  "T-6ff06f": {
+    "status": "mismatch",
+    "field": "year"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "tid": "T-7bd9ad",
+  "product": "PixelForge",
+  "error_code": "E-4100",
+  "platform": "ios",
+  "subject": "Export produces empty file",
+  "body": "Download completes but the file is empty. The problem is intermittent but happens most mornings. Nothing changed on our side as far as we can tell. We already tried restarting the device and clearing the cache. The same steps worked fine until recently."
+}

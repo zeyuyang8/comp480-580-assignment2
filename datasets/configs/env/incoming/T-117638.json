@@ -1,0 +1,7 @@
+{
+  "tid": "T-117638",
+  "service": "gateway",
+  "env_a": "staging",
+  "env_b": "dev",
+  "question": "List the dotted keys (section.key) whose values differ between the two environments."
+}

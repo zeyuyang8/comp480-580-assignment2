@@ -1,0 +1,5 @@
+{
+  "tid": "T-cffed8",
+  "title": "Crash in production",
+  "report": "The request fails for some users. Please advise as this is blocking our month-end work. Nothing changed on our side as far as we can tell.\nTraceback (most recent call last):\n  File \"src/search/utils.py\", line 102, in refresh\nZeroDivisionError: unexpected state\nBuild: 4.4.12"
+}

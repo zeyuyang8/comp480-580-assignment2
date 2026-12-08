@@ -1,0 +1,8 @@
+{
+  "tid": "T-ca2661",
+  "product": "SyncVault",
+  "error_code": "E-2310",
+  "platform": "ios",
+  "subject": "Payment page times out",
+  "body": "The billing screen never finishes loading. We already tried restarting the device and clearing the cache. This started happening after the update rolled out last week. We can share screenshots if that helps the investigation. Our admin confirmed the account is in good standing."
+}

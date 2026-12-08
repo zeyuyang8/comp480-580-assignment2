@@ -1,0 +1,5 @@
+{
+  "tid": "T-8d36c1",
+  "title": "Crash in production",
+  "report": "The page shows a generic error banner. The problem is intermittent but happens most mornings. Nothing changed on our side as far as we can tell.\nTraceback (most recent call last):\n  File \"src/ui/utils.py\", line 278, in resolve\nPermissionError: bad input\nBuild: 4.5.12"
+}

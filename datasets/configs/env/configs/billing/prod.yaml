@@ -1,0 +1,70 @@
+# billing configuration (prod)
+server:
+  port: 93
+  workers: 254
+  timeout_s: 412
+  keepalive_s: info
+  max_body_kb: true
+database:
+  host: 153
+  pool_size: lfu
+  pool_timeout_s: 419
+  replica_count: 499
+  ssl_mode: disable
+cache:
+  ttl_s: 398
+  max_items: true
+  eviction: 103
+  shards: 493
+logging:
+  level: info
+  format: 117
+  sample_rate: true
+  retention_days: lru
+features:
+  new_ui: require
+  beta_api: lru
+  audit_trail: 478
+  rate_limit_rps: disable
+  canary_percent: false
+queue:
+  broker: true
+  prefetch: 283
+  retry_limit: true
+  dead_letter: disable
+metrics:
+  enabled: false
+  port: debug
+  interval_s: false
+  histogram_buckets: json
+  push_gateway: debug
+auth:
+  provider: 433
+  token_ttl_s: 497
+  refresh_ttl_s: 146
+  mfa_required: lru
+  session_cookie: 464
+storage:
+  bucket: lfu
+  region_code: require
+  multipart_mb: require
+  encryption: 12
+  lifecycle_days: true
+http_client:
+  connect_timeout_s: 157
+  read_timeout_s: true
+  retries: 264
+  backoff_ms: 66
+  pool_max: 183
+tracing:
+  sampler: true
+  ratio: lfu
+  exporter: 447
+  batch_size: false
+  queue_size: 148
+limits:
+  cpu_millis: 192
+  memory_mb: 177
+  max_connections: 420
+  max_threads: debug
+  open_files: 421

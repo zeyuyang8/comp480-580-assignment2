@@ -1,0 +1,300 @@
+2026-11-08T00:00:12Z INFO svc=orders req=4b1c5d4d msg=ok latency_ms=96
+2026-11-08T00:05:38Z INFO svc=orders req=d0a4f717 msg=ok latency_ms=59
+2026-11-08T00:10:12Z INFO svc=orders req=275815a2 msg=ok latency_ms=15
+2026-11-08T00:16:29Z INFO svc=orders req=8b7a3482 msg=ok latency_ms=98
+2026-11-08T00:20:08Z WARN svc=orders req=af067661 msg=slow response latency_ms=1839
+2026-11-08T00:25:51Z INFO svc=orders req=f4425b29 msg=ok latency_ms=114
+2026-11-08T00:30:22Z INFO svc=orders req=271538ea msg=ok latency_ms=9
+2026-11-08T00:33:03Z INFO svc=orders req=b0272ed4 msg=ok latency_ms=49
+2026-11-08T00:39:18Z INFO svc=orders req=d2eb78f6 msg=ok latency_ms=68
+2026-11-08T00:42:29Z INFO svc=orders req=80b48165 msg=ok latency_ms=8
+2026-11-08T00:47:29Z INFO svc=orders req=ec2e49e7 msg=ok latency_ms=19
+2026-11-08T00:54:02Z INFO svc=orders req=7c28cd14 msg=ok latency_ms=97
+2026-11-08T00:56:39Z INFO svc=orders req=bbb5e07e msg=ok latency_ms=63
+2026-11-08T01:02:55Z INFO svc=orders req=58904cbb msg=ok latency_ms=15
+2026-11-08T01:07:33Z ERROR svc=orders req=9f08fe5e code=UPSTREAM_502 msg=request failed
+2026-11-08T01:10:08Z WARN svc=orders req=62718f06 msg=slow response latency_ms=1928
+2026-11-08T01:17:16Z INFO svc=orders req=14ce6e67 msg=ok latency_ms=115
+2026-11-08T01:22:10Z INFO svc=orders req=1dda6076 msg=ok latency_ms=58
+2026-11-08T01:24:01Z INFO svc=orders req=09c049ef msg=ok latency_ms=98
+2026-11-08T01:28:44Z INFO svc=orders req=085f10d3 msg=ok latency_ms=13
+2026-11-08T01:36:20Z ERROR svc=orders req=311b90c9 code=TLS_HANDSHAKE msg=request failed
+2026-11-08T01:38:12Z INFO svc=orders req=ed1daf2e msg=ok latency_ms=60
+2026-11-08T01:43:21Z INFO svc=orders req=95faf68c msg=ok latency_ms=93
+2026-11-08T01:48:11Z INFO svc=orders req=fcd4b06a msg=ok latency_ms=21
+2026-11-08T01:55:00Z INFO svc=orders req=5200b675 msg=ok latency_ms=50
+2026-11-08T01:57:39Z INFO svc=orders req=725314b7 msg=ok latency_ms=107
+2026-11-08T02:04:30Z INFO svc=orders req=43f6e19c msg=ok latency_ms=62
+2026-11-08T02:06:56Z INFO svc=orders req=a6b137c8 msg=ok latency_ms=95
+2026-11-08T02:11:28Z INFO svc=orders req=57826041 msg=ok latency_ms=93
+2026-11-08T02:16:39Z INFO svc=orders req=94e63afd msg=ok latency_ms=31
+2026-11-08T02:22:52Z INFO svc=orders req=0f98e0d0 msg=ok latency_ms=80
+2026-11-08T02:24:57Z INFO svc=orders req=365141dd msg=ok latency_ms=44
+2026-11-08T02:30:46Z INFO svc=orders req=be8bf637 msg=ok latency_ms=44
+2026-11-08T02:34:13Z INFO svc=orders req=d55682fa msg=ok latency_ms=42
+2026-11-08T02:39:57Z INFO svc=orders req=da0f1608 msg=ok latency_ms=90
+2026-11-08T02:44:02Z WARN svc=orders req=43b99bd7 msg=slow response latency_ms=1915
+2026-11-08T02:50:00Z INFO svc=orders req=91f04cdd msg=ok latency_ms=35
+2026-11-08T02:55:26Z INFO svc=orders req=8739f1d5 msg=ok latency_ms=70
+2026-11-08T02:57:32Z WARN svc=orders req=53057a5c msg=slow response latency_ms=820
+2026-11-08T03:04:42Z INFO svc=orders req=e06d7e2b msg=ok latency_ms=105
+2026-11-08T03:09:59Z INFO svc=orders req=9b2d2cae msg=ok latency_ms=25
+2026-11-08T03:14:39Z INFO svc=orders req=2d62e859 msg=ok latency_ms=71
+2026-11-08T03:17:00Z INFO svc=orders req=b74e4c3d msg=ok latency_ms=109
+2026-11-08T03:22:51Z INFO svc=orders req=2c11d16c msg=ok latency_ms=108
+2026-11-08T03:26:52Z INFO svc=orders req=fb119d6a msg=ok latency_ms=41
+2026-11-08T03:33:05Z INFO svc=orders req=56dda4b9 msg=ok latency_ms=53
+2026-11-08T03:36:06Z INFO svc=orders req=b01dbf28 msg=ok latency_ms=22
+2026-11-08T03:41:25Z INFO svc=orders req=e347db1c msg=ok latency_ms=43
+2026-11-08T03:45:59Z INFO svc=orders req=3f323315 msg=ok latency_ms=72
+2026-11-08T03:48:58Z INFO svc=orders req=786992c7 msg=ok latency_ms=76
+2026-11-08T03:55:23Z INFO svc=orders req=8ea0db09 msg=ok latency_ms=80
+2026-11-08T03:58:36Z INFO svc=orders req=41b2ca71 msg=ok latency_ms=28
+2026-11-08T04:05:24Z INFO svc=orders req=263114d6 msg=ok latency_ms=77
+2026-11-08T04:08:16Z INFO svc=orders req=f18449f6 msg=ok latency_ms=52
+2026-11-08T04:12:31Z INFO svc=orders req=60dfc0c8 msg=ok latency_ms=114
+2026-11-08T04:17:24Z WARN svc=orders req=965a3c16 msg=slow response latency_ms=2543
+2026-11-08T04:23:24Z INFO svc=orders req=145f0977 msg=ok latency_ms=8
+2026-11-08T04:26:03Z INFO svc=orders req=595eeef0 msg=ok latency_ms=66
+2026-11-08T04:31:50Z INFO svc=orders req=b183c215 msg=ok latency_ms=39
+2026-11-08T04:37:13Z INFO svc=orders req=d439c029 msg=ok latency_ms=22
+2026-11-08T04:42:43Z INFO svc=orders req=94f13169 msg=ok latency_ms=44
+2026-11-08T04:46:51Z INFO svc=orders req=0c6615dc msg=ok latency_ms=42
+2026-11-08T04:50:44Z INFO svc=orders req=3a08a110 msg=ok latency_ms=13
+2026-11-08T04:54:28Z INFO svc=orders req=bbe2ddc9 msg=ok latency_ms=46
+2026-11-08T04:59:42Z INFO svc=orders req=4dfb9c7e msg=ok latency_ms=19
+2026-11-08T05:05:03Z INFO svc=orders req=5b7ad914 msg=ok latency_ms=6
+2026-11-08T05:10:07Z INFO svc=orders req=6f248f5f msg=ok latency_ms=23
+2026-11-08T05:14:10Z ERROR svc=orders req=ae837929 code=TLS_HANDSHAKE msg=request failed
+2026-11-08T05:19:18Z WARN svc=orders req=de51656e msg=slow response latency_ms=2797
+2026-11-08T05:22:27Z INFO svc=orders req=b59a1084 msg=ok latency_ms=13
+2026-11-08T05:27:09Z INFO svc=orders req=bd7dd153 msg=ok latency_ms=61
+2026-11-08T05:34:25Z WARN svc=orders req=d1941030 msg=slow response latency_ms=2108
+2026-11-08T05:37:42Z INFO svc=orders req=f48a90ae msg=ok latency_ms=65
+2026-11-08T05:41:00Z INFO svc=orders req=fa1a9c64 msg=ok latency_ms=45
+2026-11-08T05:46:55Z ERROR svc=orders req=02d5c129 code=DB_TIMEOUT msg=request failed
+2026-11-08T05:51:52Z INFO svc=orders req=9c0fc807 msg=ok latency_ms=86
+2026-11-08T05:57:31Z INFO svc=orders req=7dc0224b msg=ok latency_ms=108
+2026-11-08T06:01:17Z INFO svc=orders req=42144784 msg=ok latency_ms=117
+2026-11-08T06:05:48Z INFO svc=orders req=dd82ce6f msg=ok latency_ms=45
+2026-11-08T06:09:54Z INFO svc=orders req=9d1a30ce msg=ok latency_ms=9
+2026-11-08T06:15:15Z INFO svc=orders req=6492498b msg=ok latency_ms=55
+2026-11-08T06:19:57Z INFO svc=orders req=e6499933 msg=ok latency_ms=8
+2026-11-08T06:24:00Z INFO svc=orders req=5c04b637 msg=ok latency_ms=64
+2026-11-08T06:27:55Z INFO svc=orders req=af524aa8 msg=ok latency_ms=118
+2026-11-08T06:35:03Z INFO svc=orders req=e9a337fa msg=ok latency_ms=97
+2026-11-08T06:38:50Z INFO svc=orders req=181c1b8f msg=ok latency_ms=47
+2026-11-08T06:44:10Z INFO svc=orders req=10a733d0 msg=ok latency_ms=108
+2026-11-08T06:47:36Z INFO svc=orders req=5f655642 msg=ok latency_ms=16
+2026-11-08T06:53:55Z INFO svc=orders req=9ee18938 msg=ok latency_ms=66
+2026-11-08T06:55:57Z INFO svc=orders req=f890592e msg=ok latency_ms=36
+2026-11-08T07:02:30Z INFO svc=orders req=1449abe0 msg=ok latency_ms=56
+2026-11-08T07:06:25Z INFO svc=orders req=5074224b msg=ok latency_ms=44
+2026-11-08T07:12:04Z INFO svc=orders req=bf54665f msg=ok latency_ms=109
+2026-11-08T07:17:06Z INFO svc=orders req=47b3dd2e msg=ok latency_ms=41
+2026-11-08T07:20:44Z INFO svc=orders req=037485ef msg=ok latency_ms=35
+2026-11-08T07:23:42Z WARN svc=orders req=bc2b291b msg=slow response latency_ms=2368
+2026-11-08T07:28:35Z INFO svc=orders req=1bcf57bb msg=ok latency_ms=65
+2026-11-08T07:34:50Z INFO svc=orders req=071927f9 msg=ok latency_ms=44
+2026-11-08T07:39:46Z INFO svc=orders req=3b5aa796 msg=ok latency_ms=99
+2026-11-08T07:43:12Z WARN svc=orders req=35be28f7 msg=slow response latency_ms=2585
+2026-11-08T07:47:42Z INFO svc=orders req=1c50bf9d msg=ok latency_ms=49
+2026-11-08T07:54:15Z INFO svc=orders req=5d31ae83 msg=ok latency_ms=17
+2026-11-08T07:57:58Z INFO svc=orders req=1666a6fe msg=ok latency_ms=108
+2026-11-08T08:01:48Z WARN svc=orders req=eecf5d7a msg=slow response latency_ms=1794
+2026-11-08T08:08:09Z INFO svc=orders req=f60c1a2d msg=ok latency_ms=28
+2026-11-08T08:11:43Z ERROR svc=orders req=6120532e code=QUOTA_EXCEEDED msg=request failed
+2026-11-08T08:15:44Z INFO svc=orders req=0e21e93b msg=ok latency_ms=84
+2026-11-08T08:22:15Z INFO svc=orders req=b97f81a7 msg=ok latency_ms=99
+2026-11-08T08:25:21Z INFO svc=orders req=ef809044 msg=ok latency_ms=50
+2026-11-08T08:29:12Z INFO svc=orders req=822b001c msg=ok latency_ms=109
+2026-11-08T08:35:55Z ERROR svc=orders req=754fa371 code=DB_TIMEOUT msg=request failed
+2026-11-08T08:38:49Z INFO svc=orders req=99248285 msg=ok latency_ms=116
+2026-11-08T08:45:22Z INFO svc=orders req=65c12d38 msg=ok latency_ms=71
+2026-11-08T08:49:41Z INFO svc=orders req=758cd1a5 msg=ok latency_ms=103
+2026-11-08T08:52:22Z INFO svc=orders req=80113024 msg=ok latency_ms=81
+2026-11-08T08:57:57Z INFO svc=orders req=b2b134d8 msg=ok latency_ms=74
+2026-11-08T09:01:23Z INFO svc=orders req=74b1fbfd msg=ok latency_ms=28
+2026-11-08T09:06:32Z INFO svc=orders req=025cb394 msg=ok latency_ms=19
+2026-11-08T09:11:38Z INFO svc=orders req=791e45c1 msg=ok latency_ms=9
+2026-11-08T09:16:34Z INFO svc=orders req=1c2057b8 msg=ok latency_ms=46
+2026-11-08T09:21:42Z INFO svc=orders req=8605e1f7 msg=ok latency_ms=98
+2026-11-08T09:26:14Z INFO svc=orders req=e8a1250a msg=ok latency_ms=112
+2026-11-08T09:29:39Z INFO svc=orders req=2415bf99 msg=ok latency_ms=21
+2026-11-08T09:36:35Z INFO svc=orders req=9f6de0e0 msg=ok latency_ms=16
+2026-11-08T09:41:31Z INFO svc=orders req=fccc3598 msg=ok latency_ms=27
+2026-11-08T09:45:27Z INFO svc=orders req=e4faa3e7 msg=ok latency_ms=100
+2026-11-08T09:49:47Z INFO svc=orders req=92681773 msg=ok latency_ms=45
+2026-11-08T09:54:53Z INFO svc=orders req=4f767c5f msg=ok latency_ms=27
+2026-11-08T09:59:33Z INFO svc=orders req=769c1e39 msg=ok latency_ms=100
+2026-11-08T10:02:46Z INFO svc=orders req=ae30192e msg=ok latency_ms=34
+2026-11-08T10:07:18Z INFO svc=orders req=baa4f86f msg=ok latency_ms=34
+2026-11-08T10:14:39Z INFO svc=orders req=a989729e msg=ok latency_ms=111
+2026-11-08T10:16:46Z INFO svc=orders req=d49dbc66 msg=ok latency_ms=77
+2026-11-08T10:22:57Z INFO svc=orders req=e2f59ecb msg=ok latency_ms=41
+2026-11-08T10:26:35Z INFO svc=orders req=f793a274 msg=ok latency_ms=10
+2026-11-08T10:32:43Z INFO svc=orders req=1ffbc8f8 msg=ok latency_ms=73
+2026-11-08T10:34:51Z INFO svc=orders req=4b11871d msg=ok latency_ms=70
+2026-11-08T10:39:39Z INFO svc=orders req=becc12e0 msg=ok latency_ms=97
+2026-11-08T10:44:37Z INFO svc=orders req=b18f2dcf msg=ok latency_ms=92
+2026-11-08T10:49:01Z INFO svc=orders req=c0990167 msg=ok latency_ms=51
+2026-11-08T10:53:48Z INFO svc=orders req=78a0d72d msg=ok latency_ms=49
+2026-11-08T10:59:43Z INFO svc=orders req=31ed2913 msg=ok latency_ms=67
+2026-11-08T11:03:40Z INFO svc=orders req=b9b482ad msg=ok latency_ms=105
+2026-11-08T11:07:55Z INFO svc=orders req=b92f0dd6 msg=ok latency_ms=42
+2026-11-08T11:12:41Z INFO svc=orders req=6ff43a3c msg=ok latency_ms=68
+2026-11-08T11:17:22Z INFO svc=orders req=da419b24 msg=ok latency_ms=106
+2026-11-08T11:21:27Z ERROR svc=orders req=30db8c03 code=OOM_KILLED msg=request failed
+2026-11-08T11:27:29Z INFO svc=orders req=56714b92 msg=ok latency_ms=64
+2026-11-08T11:33:00Z INFO svc=orders req=84977997 msg=ok latency_ms=84
+2026-11-08T11:37:19Z INFO svc=orders req=cd5018f8 msg=ok latency_ms=99
+2026-11-08T11:41:27Z INFO svc=orders req=c2d69862 msg=ok latency_ms=71
+2026-11-08T11:45:23Z INFO svc=orders req=6952b20c msg=ok latency_ms=87
+2026-11-08T11:51:53Z INFO svc=orders req=50c845c0 msg=ok latency_ms=39
+2026-11-08T11:56:20Z INFO svc=orders req=b5d903f1 msg=ok latency_ms=30
+2026-11-08T12:01:05Z INFO svc=orders req=c6832144 msg=ok latency_ms=39
+2026-11-08T12:05:10Z INFO svc=orders req=722a88dd msg=ok latency_ms=8
+2026-11-08T12:08:56Z INFO svc=orders req=a8b03258 msg=ok latency_ms=89
+2026-11-08T12:12:49Z INFO svc=orders req=8a1dfe32 msg=ok latency_ms=5
+2026-11-08T12:19:10Z INFO svc=orders req=eb8a0bc2 msg=ok latency_ms=68
+2026-11-08T12:24:27Z INFO svc=orders req=3a312290 msg=ok latency_ms=59
+2026-11-08T12:28:08Z WARN svc=orders req=49c9a176 msg=slow response latency_ms=1650
+2026-11-08T12:32:30Z ERROR svc=orders req=2e1a3108 code=OOM_KILLED msg=request failed
+2026-11-08T12:39:06Z INFO svc=orders req=5632f0e3 msg=ok latency_ms=79
+2026-11-08T12:43:21Z INFO svc=orders req=2485ad98 msg=ok latency_ms=26
+2026-11-08T12:46:31Z INFO svc=orders req=363c4f45 msg=ok latency_ms=13
+2026-11-08T12:51:32Z INFO svc=orders req=5835ad40 msg=ok latency_ms=77
+2026-11-08T12:56:14Z INFO svc=orders req=b9be57e5 msg=ok latency_ms=29
+2026-11-08T13:01:47Z INFO svc=orders req=c03e8a54 msg=ok latency_ms=29
+2026-11-08T13:05:32Z INFO svc=orders req=4fad037d msg=ok latency_ms=99
+2026-11-08T13:10:41Z INFO svc=orders req=0077eaa4 msg=ok latency_ms=53
+2026-11-08T13:16:29Z WARN svc=orders req=022c7a8d msg=slow response latency_ms=2039
+2026-11-08T13:21:10Z WARN svc=orders req=49ccbee6 msg=slow response latency_ms=1848
+2026-11-08T13:23:49Z INFO svc=orders req=f6f3069d msg=ok latency_ms=58
+2026-11-08T13:29:26Z INFO svc=orders req=7a95fa7b msg=ok latency_ms=81
+2026-11-08T13:33:53Z INFO svc=orders req=c63afbfc msg=ok latency_ms=63
+2026-11-08T13:38:54Z INFO svc=orders req=a28492f9 msg=ok latency_ms=117
+2026-11-08T13:42:31Z INFO svc=orders req=fc7a5db6 msg=ok latency_ms=27
+2026-11-08T13:48:43Z INFO svc=orders req=b1b7e12a msg=ok latency_ms=50
+2026-11-08T13:53:08Z INFO svc=orders req=cb42004c msg=ok latency_ms=51
+2026-11-08T13:56:52Z INFO svc=orders req=1b79ab31 msg=ok latency_ms=51
+2026-11-08T14:02:08Z INFO svc=orders req=0d9e1fff msg=ok latency_ms=106
+2026-11-08T14:07:56Z INFO svc=orders req=0fb6e3a7 msg=ok latency_ms=82
+2026-11-08T14:09:35Z INFO svc=orders req=f8f67c74 msg=ok latency_ms=68
+2026-11-08T14:14:42Z INFO svc=orders req=9d40d4b1 msg=ok latency_ms=77
+2026-11-08T14:19:01Z ERROR svc=orders req=37b1113e code=TLS_HANDSHAKE msg=request failed
+2026-11-08T14:26:05Z INFO svc=orders req=ff729709 msg=ok latency_ms=89
+2026-11-08T14:28:35Z INFO svc=orders req=eaf5eda4 msg=ok latency_ms=55
+2026-11-08T14:34:58Z INFO svc=orders req=bc3f3b2e msg=ok latency_ms=88
+2026-11-08T14:38:36Z INFO svc=orders req=ea313926 msg=ok latency_ms=23
+2026-11-08T14:44:52Z INFO svc=orders req=623f2d3c msg=ok latency_ms=104
+2026-11-08T14:48:11Z INFO svc=orders req=175b61da msg=ok latency_ms=11
+2026-11-08T14:54:01Z INFO svc=orders req=14fdb71d msg=ok latency_ms=76
+2026-11-08T14:59:10Z INFO svc=orders req=718a6ed7 msg=ok latency_ms=82
+2026-11-08T15:02:39Z INFO svc=orders req=224cf800 msg=ok latency_ms=99
+2026-11-08T15:07:31Z INFO svc=orders req=23523ca4 msg=ok latency_ms=105
+2026-11-08T15:12:06Z INFO svc=orders req=82612f88 msg=ok latency_ms=55
+2026-11-08T15:16:13Z INFO svc=orders req=83303d71 msg=ok latency_ms=54
+2026-11-08T15:22:28Z INFO svc=orders req=6c45a3bf msg=ok latency_ms=76
+2026-11-08T15:26:42Z INFO svc=orders req=c36d07a9 msg=ok latency_ms=43
+2026-11-08T15:30:04Z WARN svc=orders req=ac2b407b msg=slow response latency_ms=1097
+2026-11-08T15:34:13Z INFO svc=orders req=e2243dfd msg=ok latency_ms=57
+2026-11-08T15:40:37Z INFO svc=orders req=73814d2d msg=ok latency_ms=39
+2026-11-08T15:43:52Z INFO svc=orders req=9231be1b msg=ok latency_ms=45
+2026-11-08T15:50:36Z INFO svc=orders req=6d5a3eed msg=ok latency_ms=11
+2026-11-08T15:53:33Z INFO svc=orders req=98aebdb3 msg=ok latency_ms=62
+2026-11-08T15:58:40Z INFO svc=orders req=efffca61 msg=ok latency_ms=6
+2026-11-08T16:03:50Z ERROR svc=orders req=752813df code=QUOTA_EXCEEDED msg=request failed
+2026-11-08T16:08:01Z INFO svc=orders req=ece6ef2e msg=ok latency_ms=50
+2026-11-08T16:12:59Z INFO svc=orders req=91728754 msg=ok latency_ms=115
+2026-11-08T16:17:42Z ERROR svc=orders req=e512895e code=OOM_KILLED msg=request failed
+2026-11-08T16:22:45Z INFO svc=orders req=22e1a924 msg=ok latency_ms=8
+2026-11-08T16:27:55Z INFO svc=orders req=2bdba9c0 msg=ok latency_ms=11
+2026-11-08T16:29:58Z INFO svc=orders req=c0cb2248 msg=ok latency_ms=59
+2026-11-08T16:34:20Z INFO svc=orders req=c97e63d9 msg=ok latency_ms=107
+2026-11-08T16:41:17Z INFO svc=orders req=f0ce47b5 msg=ok latency_ms=15
+2026-11-08T16:44:03Z INFO svc=orders req=ee710f36 msg=ok latency_ms=5
+2026-11-08T16:51:08Z INFO svc=orders req=77de3966 msg=ok latency_ms=79
+2026-11-08T16:52:46Z INFO svc=orders req=691ed263 msg=ok latency_ms=111
+2026-11-08T16:58:00Z INFO svc=orders req=6e6efe32 msg=ok latency_ms=85
+2026-11-08T17:05:10Z INFO svc=orders req=ebbfabcb msg=ok latency_ms=114
+2026-11-08T17:08:56Z INFO svc=orders req=0d001e0c msg=ok latency_ms=97
+2026-11-08T17:12:27Z INFO svc=orders req=0a4672b3 msg=ok latency_ms=47
+2026-11-08T17:16:09Z INFO svc=orders req=e5cb5bd0 msg=ok latency_ms=69
+2026-11-08T17:23:16Z INFO svc=orders req=fde690e8 msg=ok latency_ms=72
+2026-11-08T17:26:41Z INFO svc=orders req=9df66157 msg=ok latency_ms=53
+2026-11-08T17:32:14Z INFO svc=orders req=1b680d3f msg=ok latency_ms=24
+2026-11-08T17:37:06Z INFO svc=orders req=0fd1df97 msg=ok latency_ms=77
+2026-11-08T17:42:06Z INFO svc=orders req=2de72548 msg=ok latency_ms=38
+2026-11-08T17:45:55Z INFO svc=orders req=e27f468b msg=ok latency_ms=99
+2026-11-08T17:49:01Z INFO svc=orders req=54e23a4b msg=ok latency_ms=79
+2026-11-08T17:55:16Z INFO svc=orders req=a799957b msg=ok latency_ms=52
+2026-11-08T17:59:57Z INFO svc=orders req=cdd6acc6 msg=ok latency_ms=102
+2026-11-08T18:04:49Z INFO svc=orders req=3e1f451c msg=ok latency_ms=33
+2026-11-08T18:07:57Z INFO svc=orders req=14cb2563 msg=ok latency_ms=15
+2026-11-08T18:14:07Z INFO svc=orders req=a2805bee msg=ok latency_ms=110
+2026-11-08T18:18:47Z INFO svc=orders req=42372ae5 msg=ok latency_ms=94
+2026-11-08T18:23:25Z ERROR svc=orders req=e6be13dc code=DB_TIMEOUT msg=request failed
+2026-11-08T18:28:17Z INFO svc=orders req=ede42631 msg=ok latency_ms=21
+2026-11-08T18:31:50Z INFO svc=orders req=77b02b56 msg=ok latency_ms=80
+2026-11-08T18:36:11Z WARN svc=orders req=d8973034 msg=slow response latency_ms=2666
+2026-11-08T18:42:22Z WARN svc=orders req=9b1f8bd1 msg=slow response latency_ms=1914
+2026-11-08T18:45:33Z INFO svc=orders req=1ce8a8c9 msg=ok latency_ms=70
+2026-11-08T18:49:44Z INFO svc=orders req=aab1c22a msg=ok latency_ms=38
+2026-11-08T18:55:48Z INFO svc=orders req=4e926a66 msg=ok latency_ms=24
+2026-11-08T19:00:31Z INFO svc=orders req=96ea1729 msg=ok latency_ms=11
+2026-11-08T19:04:55Z INFO svc=orders req=3731bc31 msg=ok latency_ms=36
+2026-11-08T19:10:49Z INFO svc=orders req=4d5e5c98 msg=ok latency_ms=16
+2026-11-08T19:15:53Z INFO svc=orders req=ee5272c3 msg=ok latency_ms=75
+2026-11-08T19:18:16Z INFO svc=orders req=0ba042ef msg=ok latency_ms=7
+2026-11-08T19:25:06Z INFO svc=orders req=6fa80e8d msg=ok latency_ms=37
+2026-11-08T19:27:54Z WARN svc=orders req=b7a56d25 msg=slow response latency_ms=2562
+2026-11-08T19:33:48Z INFO svc=orders req=54c399ec msg=ok latency_ms=52
+2026-11-08T19:38:00Z INFO svc=orders req=bd3f2064 msg=ok latency_ms=12
+2026-11-08T19:43:58Z INFO svc=orders req=bd32b0e5 msg=ok latency_ms=109
+2026-11-08T19:47:21Z INFO svc=orders req=98174043 msg=ok latency_ms=70
+2026-11-08T19:51:13Z INFO svc=orders req=d9043701 msg=ok latency_ms=12
+2026-11-08T19:56:06Z INFO svc=orders req=4d3de10e msg=ok latency_ms=45
+2026-11-08T19:59:58Z INFO svc=orders req=4f458057 msg=ok latency_ms=80
+2026-11-08T20:04:19Z INFO svc=orders req=7ba649d3 msg=ok latency_ms=69
+2026-11-08T20:08:45Z INFO svc=orders req=3565ddd1 msg=ok latency_ms=102
+2026-11-08T20:13:36Z ERROR svc=orders req=ce1d4841 code=OOM_KILLED msg=request failed
+2026-11-08T20:19:27Z INFO svc=orders req=b485ed6c msg=ok latency_ms=115
+2026-11-08T20:24:41Z INFO svc=orders req=5a8d01cc msg=ok latency_ms=103
+2026-11-08T20:30:20Z INFO svc=orders req=28487ca0 msg=ok latency_ms=6
+2026-11-08T20:32:31Z INFO svc=orders req=87e1420c msg=ok latency_ms=111
+2026-11-08T20:37:42Z INFO svc=orders req=75552358 msg=ok latency_ms=30
+2026-11-08T20:43:56Z INFO svc=orders req=704d6670 msg=ok latency_ms=17
+2026-11-08T20:47:44Z INFO svc=orders req=08cabfee msg=ok latency_ms=38
+2026-11-08T20:50:49Z INFO svc=orders req=f9b1d663 msg=ok latency_ms=50
+2026-11-08T20:57:31Z INFO svc=orders req=5137d4be msg=ok latency_ms=17
+2026-11-08T21:02:58Z INFO svc=orders req=abb0a326 msg=ok latency_ms=33
+2026-11-08T21:05:11Z INFO svc=orders req=312ae74a msg=ok latency_ms=107
+2026-11-08T21:11:56Z INFO svc=orders req=4f509a35 msg=ok latency_ms=91
+2026-11-08T21:14:24Z INFO svc=orders req=8a0b9e9c msg=ok latency_ms=51
+2026-11-08T21:19:17Z INFO svc=orders req=1f9fe082 msg=ok latency_ms=38
+2026-11-08T21:25:25Z INFO svc=orders req=7d4ddbf3 msg=ok latency_ms=15
+2026-11-08T21:29:19Z INFO svc=orders req=c430e9ff msg=ok latency_ms=60
+2026-11-08T21:33:10Z INFO svc=orders req=50ed7fbe msg=ok latency_ms=11
+2026-11-08T21:39:02Z INFO svc=orders req=8df45e3f msg=ok latency_ms=59
+2026-11-08T21:45:08Z INFO svc=orders req=a519beb0 msg=ok latency_ms=89
+2026-11-08T21:48:05Z INFO svc=orders req=92f3c88f msg=ok latency_ms=32
+2026-11-08T21:53:29Z INFO svc=orders req=85cab5c4 msg=ok latency_ms=21
+2026-11-08T21:56:51Z INFO svc=orders req=a64e031d msg=ok latency_ms=69
+2026-11-08T22:03:02Z INFO svc=orders req=0dc04128 msg=ok latency_ms=107
+2026-11-08T22:06:02Z INFO svc=orders req=df228656 msg=ok latency_ms=104
+2026-11-08T22:11:25Z WARN svc=orders req=84e71ca7 msg=slow response latency_ms=856
+2026-11-08T22:15:09Z WARN svc=orders req=659cac8f msg=slow response latency_ms=2825
+2026-11-08T22:21:33Z INFO svc=orders req=e7e895a7 msg=ok latency_ms=66
+2026-11-08T22:25:26Z INFO svc=orders req=f521213c msg=ok latency_ms=72
+2026-11-08T22:29:43Z ERROR svc=orders req=e7c510b1 code=TLS_HANDSHAKE msg=request failed
+2026-11-08T22:33:41Z INFO svc=orders req=63a2b99f msg=ok latency_ms=25
+2026-11-08T22:38:45Z INFO svc=orders req=ef5061ee msg=ok latency_ms=72
+2026-11-08T22:45:36Z INFO svc=orders req=ce1d4974 msg=ok latency_ms=105
+2026-11-08T22:50:26Z INFO svc=orders req=d05ea40b msg=ok latency_ms=9
+2026-11-08T22:52:50Z INFO svc=orders req=f5bc7711 msg=ok latency_ms=37
+2026-11-08T22:58:07Z INFO svc=orders req=6cb9a539 msg=ok latency_ms=81
+2026-11-08T23:01:39Z INFO svc=orders req=1a0bc788 msg=ok latency_ms=20
+2026-11-08T23:06:15Z INFO svc=orders req=04d1470f msg=ok latency_ms=9
+2026-11-08T23:13:22Z INFO svc=orders req=130368bb msg=ok latency_ms=43
+2026-11-08T23:18:20Z INFO svc=orders req=69ca1f24 msg=ok latency_ms=13

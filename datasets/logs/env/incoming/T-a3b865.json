@@ -1,0 +1,6 @@
+{
+  "tid": "T-a3b865",
+  "service": "orders",
+  "date": "2026-11-04",
+  "question": "What are the request id and error code of the first ERROR entry in this service's log for this date?"
+}

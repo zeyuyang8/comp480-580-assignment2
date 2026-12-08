@@ -1,0 +1,34 @@
+{
+  "hosts": {
+    "tasks": 14,
+    "chars_raw": 79356,
+    "chars_sent": 45768,
+    "saved_frac": 0.42325722062603965,
+    "diff_reuses": 14,
+    "lossless": 14
+  },
+  "configs": {
+    "tasks": 14,
+    "chars_raw": 33612,
+    "chars_sent": 24231,
+    "saved_frac": 0.27909675116029986,
+    "diff_reuses": 14,
+    "lossless": 14
+  },
+  "revisions": {
+    "tasks": 14,
+    "chars_raw": 385536,
+    "chars_sent": 118177,
+    "saved_frac": 0.6934735018260292,
+    "diff_reuses": 98,
+    "lossless": 98
+  },
+  "logs": {
+    "tasks": 14,
+    "chars_raw": 606339,
+    "chars_sent": 606339,
+    "saved_frac": 0.0,
+    "diff_reuses": 0,
+    "lossless": 0
+  }
+}

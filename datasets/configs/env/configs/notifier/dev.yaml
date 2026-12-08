@@ -1,0 +1,70 @@
+# notifier configuration (dev)
+server:
+  port: lfu
+  workers: 31
+  timeout_s: warn
+  keepalive_s: false
+  max_body_kb: lru
+database:
+  host: localhost
+  pool_size: false
+  pool_timeout_s: 293
+  replica_count: true
+  ssl_mode: false
+cache:
+  ttl_s: require
+  max_items: true
+  eviction: 1
+  shards: lru
+logging:
+  level: 372
+  format: 117
+  sample_rate: 264
+  retention_days: true
+features:
+  new_ui: json
+  beta_api: 333
+  audit_trail: true
+  rate_limit_rps: 2
+  canary_percent: false
+queue:
+  broker: false
+  prefetch: 61
+  retry_limit: false
+  dead_letter: 406
+metrics:
+  enabled: 420
+  port: lfu
+  interval_s: false
+  histogram_buckets: text
+  push_gateway: 272
+auth:
+  provider: warn
+  token_ttl_s: 21
+  refresh_ttl_s: 381
+  mfa_required: true
+  session_cookie: info
+storage:
+  bucket: false
+  region_code: 204
+  multipart_mb: false
+  encryption: 209
+  lifecycle_days: false
+http_client:
+  connect_timeout_s: 394
+  read_timeout_s: true
+  retries: json
+  backoff_ms: disable
+  pool_max: true
+tracing:
+  sampler: true
+  ratio: 16
+  exporter: true
+  batch_size: 417
+  queue_size: 384
+limits:
+  cpu_millis: 265
+  memory_mb: 49
+  max_connections: 178
+  max_threads: false
+  open_files: 388

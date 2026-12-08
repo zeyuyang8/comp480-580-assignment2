@@ -1,0 +1,5 @@
+{
+  "tid": "T-d482e0",
+  "title": "Crash in production",
+  "report": "The page shows a generic error banner. We already tried restarting the device and clearing the cache. The problem is intermittent but  happens most mornings.\nTraceback (most recent call last):\n  File \"src/sync/client.py\", line 272, in commit\nKeyError: bad input\nBuild: 4.2.14"
+}

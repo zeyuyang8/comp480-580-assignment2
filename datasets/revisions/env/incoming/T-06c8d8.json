@@ -1,0 +1,6 @@
+{
+  "tid": "T-06c8d8",
+  "document": "vendor-risk-policy",
+  "parameter": "backup_hours",
+  "question": "List, in increasing order, every version number from 2 to 8 in which this parameter's value differs from its value in the previous version."
+}

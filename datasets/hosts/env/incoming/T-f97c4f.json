@@ -1,0 +1,7 @@
+{
+  "tid": "T-f97c4f",
+  "host": "batch-01",
+  "from_snapshot": "2026-09-15",
+  "to_snapshot": "2026-10-15",
+  "question": "Which packages have a different version in the later snapshot than in the earlier snapshot of this host?"
+}

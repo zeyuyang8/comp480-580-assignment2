@@ -1,0 +1,70 @@
+# scheduler configuration (staging)
+server:
+  port: 301
+  workers: disable
+  timeout_s: false
+  keepalive_s: true
+  max_body_kb: true
+database:
+  host: true
+  pool_size: text
+  pool_timeout_s: false
+  replica_count: true
+  ssl_mode: false
+cache:
+  ttl_s: 384
+  max_items: disable
+  eviction: 7
+  shards: 69
+logging:
+  level: true
+  format: true
+  sample_rate: true
+  retention_days: false
+features:
+  new_ui: 121
+  beta_api: 245
+  audit_trail: info
+  rate_limit_rps: require
+  canary_percent: debug
+queue:
+  broker: 169
+  prefetch: 124
+  retry_limit: lfu
+  dead_letter: 270
+metrics:
+  enabled: true
+  port: false
+  interval_s: warn
+  histogram_buckets: disable
+  push_gateway: true
+auth:
+  provider: info
+  token_ttl_s: 118
+  refresh_ttl_s: false
+  mfa_required: false
+  session_cookie: 296
+storage:
+  bucket: false
+  region_code: info
+  multipart_mb: 126
+  encryption: false
+  lifecycle_days: lfu
+http_client:
+  connect_timeout_s: 479
+  read_timeout_s: true
+  retries: 218
+  backoff_ms: 20
+  pool_max: lru
+tracing:
+  sampler: 305
+  ratio: 373
+  exporter: 12
+  batch_size: text
+  queue_size: 462
+limits:
+  cpu_millis: info
+  memory_mb: true
+  max_connections: lru
+  max_threads: true
+  open_files: 373

@@ -1,0 +1,7 @@
+{
+  "tid": "T-bf059e",
+  "service": "checkout",
+  "env_a": "staging",
+  "env_b": "prod",
+  "question": "List the dotted keys (section.key) whose values differ between the two environments."
+}
